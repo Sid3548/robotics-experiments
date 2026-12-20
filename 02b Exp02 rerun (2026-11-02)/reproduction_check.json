@@ -1,0 +1,8 @@
+{
+  "exit_code": 0,
+  "results_sha256_before": "e361620796508b470a880032ef314fe706de74d0b1872b357af4ce0817d60f61",
+  "results_sha256_after": "e361620796508b470a880032ef314fe706de74d0b1872b357af4ce0817d60f61",
+  "results_byte_identical": true,
+  "physics_trials_this_run": 0,
+  "reused_trials": 4680
+}

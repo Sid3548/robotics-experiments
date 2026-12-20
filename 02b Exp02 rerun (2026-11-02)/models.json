@@ -1,0 +1,89 @@
+[
+  {
+    "arm": "AhiskaAI-10M-Instruct",
+    "repo": "AhiskaAI/AhiskaAI-10M-Experimental-v0.1-Instruct",
+    "revision": "a1a95f8af3af7498e7eabb636d1e483f33a7ba52",
+    "params_m": 10.3,
+    "mlx_4bit": false,
+    "story": false,
+    "chatml": true
+  },
+  {
+    "arm": "Stentor-30M-Instruct",
+    "repo": "StentorLabs/Stentor-30M-Instruct",
+    "revision": "25746d4ee9ce83dc7296f8757f02b5663c112f0f",
+    "params_m": 30.4,
+    "mlx_4bit": false,
+    "story": false
+  },
+  {
+    "arm": "TinyStories-26M-Instruct",
+    "repo": "Raising-an-llm/tinystories-30m-instruct",
+    "revision": "80bcb448bcaed0c41a521086fdcd185d5f11eddf",
+    "params_m": 26.2,
+    "mlx_4bit": false,
+    "story": true
+  },
+  {
+    "arm": "SmolLM2-135M-Instruct",
+    "repo": "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+    "params_m": 135,
+    "mlx_4bit": false,
+    "story": false
+  },
+  {
+    "arm": "SmolLM2-360M-Instruct",
+    "repo": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+    "params_m": 360,
+    "mlx_4bit": false,
+    "story": false
+  },
+  {
+    "arm": "Qwen2.5-0.5B-Instruct",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "params_m": 494,
+    "mlx_4bit": false,
+    "story": false
+  },
+  {
+    "arm": "Qwen2.5-1.5B-Instruct",
+    "repo": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "params_m": 1544,
+    "mlx_4bit": false,
+    "story": false
+  },
+  {
+    "arm": "SmolLM2-1.7B-Instruct",
+    "repo": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "revision": "31b70e2e869a7173562077fd711b654946d38674",
+    "params_m": 1711,
+    "mlx_4bit": false,
+    "story": false
+  },
+  {
+    "arm": "Qwen2.5-3B-Instruct-4bit",
+    "repo": "mlx-community/Qwen2.5-3B-Instruct-4bit",
+    "revision": "4f83f8f146fdf28b512a06562b671d7af4fab457",
+    "params_m": 3086,
+    "mlx_4bit": true,
+    "story": false
+  },
+  {
+    "arm": "material-MiniLM-22M",
+    "kind": "material",
+    "repo": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "params_m": 22.7
+  },
+  {
+    "arm": "GPT-6.1-Sol-multipliers",
+    "kind": "sol_multiplier",
+    "repo": "gpt-6.1-sol",
+    "revision": "service-alias-not-immutable",
+    "params_m": null
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "repo": "AhiskaAI/AhiskaAI-10M-Experimental-v0.1-Instruct",
+  "revision": "a1a95f8af3af7498e7eabb636d1e483f33a7ba52",
+  "device": "cpu",
+  "dtype": "float32",
+  "parameter_count": 10271520,
+  "load_s": 0.40744708300189814,
+  "peak_process_rss_bytes": 416006144
+}

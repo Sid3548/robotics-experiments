@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "repo": "gpt-6.1-sol",
+  "revision": "service-alias-not-immutable",
+  "parameter_count": null,
+  "device": "remote service via clean CLI",
+  "dtype": "undisclosed",
+  "load_s": null
+}

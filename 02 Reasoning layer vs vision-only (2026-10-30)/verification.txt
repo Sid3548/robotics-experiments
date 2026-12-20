@@ -1,0 +1,3 @@
+PASS: dataset, hidden inputs, schema/fallback, force rule, actual friction, held-vs-resting, damage controls
+PASS: disjoint 384 material labels, fixed rank mappings, 22M parameter budget, held-out accuracy, density/fill mass and multipliers, clean-call provenance
+PASS: 4680 unique trials; 13 arms; matched randomization, metric identities, finite states, fallback forces, oracle caps, hidden-pair estimates

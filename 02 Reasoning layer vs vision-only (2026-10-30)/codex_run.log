@@ -1,0 +1,184 @@
+Done. **4,680 trials; 36 objects; 13 arms.** Checks pass. Cached rerun gives byte-identical results.
+
+**Cached GPT arm: 76.9% clean lifts. Size-only: 49.4%. Material classifier: 51.1%.**
+
+Important caveat: same GPT family authored estimated ground truth. Possible circularity. Results show synthetic-benchmark performance, not verified physical skill.
+
+Full report: [summary.md](</Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/summary.md>). Figure: [scaling.png](</Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/scaling.png>).
+
+**Main table**
+
+360 trials per arm. “Clean” = successful hold without damage. Excess = mean commanded force / minimum holding force. Low excess alongside drops means undergripping.
+
+Latency = mean / median seconds per unique input. Local models ran CPU; GPT timing includes CLI/network overhead.
+
+| Arm | Success % | Damage % | Clean % | Excess × | Parse fail % | Latency s |
+|---|---:|---:|---:|---:|---:|---:|
+| A: fixed 10 N | 80.6 | 47.2 | 33.3 | 64.25 | — | — |
+| B: vision-size | 76.7 | 27.8 | 49.4 | 19.04 | — | — |
+| AhiskaAI 10M | 76.7 | 27.8 | 49.4 | 19.04 | 100.0 | 0.77 / 0.72 |
+| Stentor 30M | 76.7 | 27.8 | 49.4 | 19.04 | 100.0 | 1.63 / 1.62 |
+| TinyStories 26M | 76.7 | 27.8 | 49.4 | 19.04 | 100.0 | 1.33 / 1.33 |
+| SmolLM2 135M | 65.6 | 19.4 | 46.7 | 18.22 | 88.9 | 4.75 / 4.88 |
+| SmolLM2 360M | 2.8 | 0.0 | 2.8 | 0.08 | 2.8 | 6.39 / 4.58 |
+| Qwen2.5 0.5B | 30.0 | 19.4 | 10.6 | 7.87 | 0.0 | 4.79 / 4.74 |
+| Qwen2.5 1.5B | 63.3 | 25.0 | 38.3 | 15.11 | 2.8 | 28.49 / 25.24 |
+| SmolLM2 1.7B | 38.3 | 11.1 | 27.2 | 8.63 | 5.6 | 43.58 / 26.35 |
+| E: MiniLM material classifier | 67.8 | 16.7 | 51.1 | 9.15 | N/A | 0.022 / 0.020 |
+| F: audited cached GPT-6.1-Sol | 93.6 | 16.7 | 76.9 | 7.68 | 0.0 | 9.36 / 8.85 |
+| D: oracle | 99.4 | 0.0 | 99.4 | 1.98 | — | — |
+
+Tiny models match B entirely through fallback. Best C arm, SmolLM2-135M, also mostly falls back. Valid JSON alone gives no guarantee of sound physics.
+
+**Trick pairs**
+
+Cells = clean success %, first / second member. Pair members receive identical names and sizes. Hidden properties never included in prompts.
+
+| Arm | Real / foam brick | Empty / full bottle | Hollow / solid ball | Raw / boiled egg | All tricks % |
+|---|---|---|---|---|---:|
+| Fixed | 0 / 0 | 100 / 0 | 100 / 0 | 0 / 100 | 37.5 |
+| Size-only | 0 / 0 | 100 / 100 | 100 / 0 | 100 / 100 | 62.5 |
+| AhiskaAI 10M | 0 / 0 | 100 / 100 | 100 / 0 | 100 / 100 | 62.5 |
+| Stentor 30M | 0 / 0 | 100 / 100 | 100 / 0 | 100 / 100 | 62.5 |
+| TinyStories 26M | 0 / 0 | 100 / 100 | 100 / 0 | 100 / 100 | 62.5 |
+| SmolLM2 135M | 0 / 0 | 100 / 100 | 100 / 0 | 100 / 100 | 62.5 |
+| SmolLM2 360M | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0.0 |
+| Qwen2.5 0.5B | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0.0 |
+| Qwen2.5 1.5B | 100 / 0 | 100 / 0 | 0 / 0 | 0 / 0 | 25.0 |
+| SmolLM2 1.7B | 0 / 0 | 100 / 0 | 0 / 0 | 100 / 100 | 37.5 |
+| Material classifier | 100 / 0 | 100 / 100 | 0 / 0 | 100 / 100 | 62.5 |
+| Cached GPT | 100 / 0 | 100 / 100 | 100 / 100 | 100 / 100 | 87.5 |
+| Oracle | 100 / 100 | 100 / 100 | 100 / 100 | 100 / 100 | 100.0 |
+
+Hidden truth unidentifiable from these inputs. Some pairs still admit common safe force. Real/foam brick safe-force intervals do not overlap.
+
+**Property error**
+
+Mean `|ln(estimate / nominal truth)|`. Zero exact; 0.69 roughly factor-two error. Only non-fallback estimates below. Different valid subsets prevent direct error ranking.
+
+| Model | Valid objects | Mass | μ | Stiffness | Safe squeeze |
+|---|---:|---:|---:|---:|---:|
+| AhiskaAI 10M | 0/36 | — | — | — | — |
+| Stentor 30M | 0/36 | — | — | — | — |
+| TinyStories 26M | 0/36 | — | — | — | — |
+| SmolLM2 135M | 4/36 | 0.66 | 1.83 | 10.41 | 4.36 |
+| SmolLM2 360M | 35/36 | 1.34 | 5.01 | 17.31 | 8.13 |
+| Qwen2.5 0.5B | 36/36 | 2.69 | 2.07 | 7.10 | 4.38 |
+| Qwen2.5 1.5B | 35/36 | 1.58 | 0.38 | 2.93 | 3.43 |
+| SmolLM2 1.7B | 34/36 | 1.30 | 2.68 | 14.10 | 4.17 |
+| Material classifier | 36/36 | 0.92 | 0.28 | 1.52 | 1.23 |
+| Cached GPT | 36/36 | 0.62 | — | — | — |
+
+E properties come from class table. F supplies mass/grasp multipliers; unreturned properties remain absent.
+
+Mass and friction set force; safe squeeze caps it. **Predicted stiffness never changes controller force.** No causal stiffness-reasoning benefit established.
+
+**Paired change versus size-only**
+
+Percentage points of clean success. Exploratory 95% object-bootstrap intervals, 4,000 resamples. No correction for winner selection or multiple comparisons; no coverage of uncertain ground truth.
+
+| Arm | Change | 95% interval |
+|---|---:|---|
+| Three tiny probes | 0.0 | [0.0, 0.0] |
+| SmolLM2 135M | −2.8 | [−8.3, 0.0] |
+| SmolLM2 360M | −46.7 | [−63.9, −29.4] |
+| Qwen2.5 0.5B | −38.9 | [−55.6, −23.9] |
+| Qwen2.5 1.5B | −11.1 | [−30.6, +8.3] |
+| SmolLM2 1.7B | −22.2 | [−43.9, −0.6] |
+| Material classifier | +1.7 | [−15.0, +17.8] |
+| Cached GPT | +27.5 | [+13.6, +42.5] |
+
+**Material classification versus general models**
+
+E uses frozen [MiniLM encoder](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2): 22,713,216 parameters, plus 6,160 trained logistic-regression parameters. Training: 384 model-labelled household objects, zero normalized test-name overlap. Pretraining corpus overlap unknown.
+
+Held-out classification: **58.3%, 21/36**. Training accuracy: 95.3%. Taxonomy covers 34/36; soap/ice outside taxonomy, counted wrong. Covered-object accuracy: 61.8%.
+
+Sixteen material/structure classes. Density, friction, fill factor and hardness/fragility ranks all estimated. Solid steel hardness rank 100. Ranks ordinal, not measured population percentiles.
+
+Mappings:
+
+- `stiffness = 10^(2 + 4 hardness/100)`
+- `safe_force = 500 × 10^(−3 fragility/100) N`
+- `mass = density × box volume × fill_factor`
+- `grasp_mult = F_E / F_B`
+- `lift_mult = m_E / m_B`
+
+No grasp-outcome tuning. Table authored after initial baseline run; no blind preregistration claimed.
+
+E versus best C: **+4.4 points**, interval **[−12.2, +20.6]**. E versus cached GPT: **−25.8 points**, interval **[−43.6, −8.6]**. Material arm does not match cached GPT score here; training and output protocols differ.
+
+E reduces damage but increases failed holds versus B. Helps empty cup, knife, dumbbell and real brick. Loses avocado, sponge, stress ball and hollow ball. Shared soft-fruit cap around 1.41 N undergrips avocado/tomato; low foam-density prior undergrips sponge/stress ball.
+
+Egg classification wrong—`firm_fruit_veg`—yet both eggs get 100% clean success. Correct grasp outcome can coexist with wrong material label.
+
+**GPT provenance**
+
+Initial calls inside this session failed app-server initialization. [SOL_ARM_NOTE.md](</Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/SOL_ARM_NOTE.md>) confirms Claude ran unchanged clean-call code outside Codex sandbox and supplied cache.
+
+Me audited all 32 recorded prompts, requested model/read-only flags, empty directories, absence of tool events, JSON replies and force arithmetic. All passed. Independently recomputed 360 GPT physics trials; all match external results within `1e−12`.
+
+Fresh model execution not independently reproduced inside this managed session. Cached results carry that provenance limitation. Same-family authorship of assumed truth may favor GPT even without file leakage.
+
+F’s lift multiplier updates mass estimate only; scripted lift controller stays same. CLI/network latency differs from local inference latency. Model parameter count/precision undisclosed; service alias not immutable. Clean-call method follows [official CLI documentation](https://learn.chatgpt.com/docs/non-interactive-mode).
+
+**Hardware and size limits**
+
+MuJoCo 3.17.0; Python 3.10.1; Apple Silicon. Metal/MPS unavailable here. Local C models used CPU, four threads; E used two.
+
+| Model | Actual parameters | Precision | Load s |
+|---|---:|---|---:|
+| AhiskaAI | 10,271,520 | float32 | 0.41 |
+| TinyStories | 26,158,464 | float32 | 0.43 |
+| Stentor | 30,419,712 | float32 | 0.74 |
+| SmolLM2 135M | 134,515,008 | float32 | 0.66 |
+| SmolLM2 360M | 361,821,120 | float32 | 2.16 |
+| Qwen2.5 0.5B | 494,032,768 | float32 | 2.70 |
+| Qwen2.5 1.5B | 1,543,714,304 | float16 | 8.28 |
+| SmolLM2 1.7B | 1,711,376,384 | float16 | 7.43 |
+| Material classifier | 22,719,376 | encoder float32; head float64 | 0.93 |
+| GPT-6.1-Sol | Undisclosed | Undisclosed | — |
+
+Model files: **8.87 GB**. Largest recorded worker peak RSS: **3.67 GB**. CPU timings affected by background work; no isolated GPU-speed claim.
+
+Tiny search found [AhiskaAI](https://huggingface.co/AhiskaAI/AhiskaAI-10M-Experimental-v0.1-Instruct), [TinyStories](https://huggingface.co/Raising-an-llm/tinystories-30m-instruct), and [Stentor](https://huggingface.co/StentorLabs/Stentor-30M-Instruct). All attempted. English/language alignment and story-specific training confound tiny-model results. Search not exhaustive; no claim that usable 10–30M model cannot exist.
+
+**Ten-line conclusion**
+
+1. 36 objects, 13 arms, ten matched trials each.
+2. Clean lifts: fixed 33.3%; size-only 49.4%; oracle 99.4%.
+3. No tested C model beats size-only.
+4. Smallest C with any valid JSON: 135M; still 88.9% parse failure.
+5. Three tiny probes fail every JSON request; fallback supplies their scores.
+6. Material classifier gets 51.1% clean; 58.3% classification accuracy.
+7. Audited cached GPT gets 76.9% clean, +27.5 points over size-only.
+8. Hidden contents/material cannot be recovered from identical inputs.
+9. Stiffness prediction contributes zero to this force rule.
+10. Same-family assumed truth may bias results; useful minimum size remains unknown.
+
+**Method limits**
+
+- Twelve masses/grasp widths cited from [DeliGrasp Table 1](https://arxiv.org/html/2403.07832v3#S3.T1). Other dimensions and all friction, stiffness/damage limits estimated. No specimens measured here.
+- Shared trial draws: mass ±10%, friction ±20%; seed `20261030`. Oracle sees realized truth. Two oracle failures need force above safe limit.
+- All objects box proxies; perfect pose/size, scripted gripper, no detector noise, tactile adaptation or fracture dynamics.
+- Lift target 10 cm; success requires rise ≥9 cm, slip ≤1 cm, bilateral contact throughout final 0.5 s. Physics timestep 1 ms; measurements every 5 ms.
+- Explicit contact pairs preserve low friction. Negative-solref softness remains acceleration-space contact proxy, **not calibrated material N/m**. Squash measures lost aperture, not actual strain. [MuJoCo documentation](https://mujoco.readthedocs.io/en/stable/modeling.html#solver-parameters).
+- Damage = command above safe threshold or excessive squash. Labels do not break object physically. Transient stress damage otherwise unmodeled.
+- C uses fixed prompt, greedy decoding, 160-token budget. Invalid four-property JSON falls back entirely to B. Prompt budgets fit model contexts.
+- Family, training, precision, protocol and assumed truth confound pure size scaling. JSON failure does not prove absent physical knowledge.
+- Damage sensitivity at half/double assumed limits saved. MuJoCo warnings: **zero**.
+
+**Files and run**
+
+```sh
+python3 run_all.py
+```
+
+- Core: [run_all.py](</Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/run_all.py>), [objects.csv](</Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/objects.csv>), [results.csv](</Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/results.csv>), [README.md](</Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/README.md>), `summary.md`.
+- Code: `inference.py`, `simulation.py`, `material_layer.py`, `cloud_layer.py`, `reporting.py`, `plotting.py`, `verify.py`, data constructors.
+- Analysis: arm/object summaries, property errors, paired comparisons, damage sensitivity, multipliers, key comparison, material-versus-LM/GPT CSVs.
+- Material artifacts: training/classes/test-label CSVs, classifier weights, embeddings, predictions, confusion matrix, metrics and overlap audit.
+- Reproduction: pinned requirements/models, randomization/config/environment, download inventory, prompt-length audit, `verification.txt`, `reproduction_check.json`.
+- Evidence: `estimates/`, `logs/`, `llm_cache/`; GPT audit and original external-run note/results. Figures: `scaling.png`, `scaling.svg`.
+
+Skipped: **Qwen2.5-3B-Instruct 4-bit**, no Metal device. Optional **4M BERT classifier** not run.

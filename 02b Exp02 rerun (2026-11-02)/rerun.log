@@ -1,0 +1,67 @@
+Cached complete: AhiskaAI-10M-Instruct
+Cached complete: Stentor-30M-Instruct
+Cached complete: TinyStories-26M-Instruct
+Cached complete: SmolLM2-135M-Instruct
+Cached complete: SmolLM2-360M-Instruct
+Cached complete: Qwen2.5-0.5B-Instruct
+Cached complete: Qwen2.5-1.5B-Instruct
+Cached complete: SmolLM2-1.7B-Instruct
+Start Qwen2.5-3B-Instruct-4bit log: Qwen2.5-3B-Instruct-4bit.log
+{
+  "status": "complete",
+  "repo": "mlx-community/Qwen2.5-3B-Instruct-4bit",
+  "revision": "4f83f8f146fdf28b512a06562b671d7af4fab457",
+  "device": "metal",
+  "dtype": "4bit",
+  "parameter_count": null,
+  "load_s": 1.8985925000160933,
+  "peak_process_rss_bytes": 472514560
+}
+Cached complete: material-MiniLM-22M
+Start GPT-6.1-Sol-multipliers log: GPT-6.1-Sol-multipliers.log
+{
+  "status": "complete",
+  "repo": "gpt-6.1-sol",
+  "revision": "service-alias-not-immutable",
+  "parameter_count": null,
+  "device": "remote service via clean CLI",
+  "dtype": "undisclosed",
+  "load_s": null
+}
+Sim complete paper_airplane 140 trials
+Sim complete paper_cup 280 trials
+Sim complete dried_yuba 420 trials
+Sim complete raspberry 560 trials
+Sim complete hard_taco 700 trials
+Sim complete mandarin 840 trials
+Sim complete stuffed_toy 980 trials
+Sim complete cup_water 1120 trials
+Sim complete bag_noodles 1260 trials
+Sim complete avocado 1400 trials
+Sim complete spray_bottle 1540 trials
+Sim complete bag_rice 1680 trials
+Sim complete sponge 1820 trials
+Sim complete egg_raw 1960 trials
+Sim complete egg_boiled 2100 trials
+Sim complete tofu 2240 trials
+Sim complete bread 2380 trials
+Sim complete chips_bag 2520 trials
+Sim complete banana 2660 trials
+Sim complete tomato 2800 trials
+Sim complete stress_ball 2940 trials
+Sim complete pen 3080 trials
+Sim complete knife 3220 trials
+Sim complete bottle_empty 3360 trials
+Sim complete dumbbell 3500 trials
+Sim complete brick_real 3640 trials
+Sim complete brick_foam 3780 trials
+Sim complete opaque_empty 3920 trials
+Sim complete opaque_full 4060 trials
+Sim complete ball_hollow 4200 trials
+Sim complete ball_solid 4340 trials
+Sim complete pan_handle 4480 trials
+Sim complete soap 4620 trials
+Sim complete wet_glass 4760 trials
+Sim complete ice_cube 4900 trials
+Sim complete water_1l 5040 trials
+Wrote summary.md and audit CSVs.

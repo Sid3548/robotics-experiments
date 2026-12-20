@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/run_all.py", line 60, in main
+    else:estimate_model(spec,obs,out)
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/inference.py", line 81, in estimate_model
+    import mlx.core as mx
+ImportError: [metal::load_device] No Metal device available. This typically occurs in headless, sandboxed, or virtualized macOS sessions where the GPU is not accessible.

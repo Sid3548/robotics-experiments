@@ -1,0 +1,1 @@
+You are controlling a robot arm with a normal two-finger parallel gripper. Let's assume you have a stack of papers on a table. You are not able to grip them. How will you solve this problem?

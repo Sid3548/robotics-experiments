@@ -1,0 +1,42 @@
+{
+ "output_shape": [
+  1,
+  50,
+  6
+ ],
+ "latency_s_each": [
+  0.234,
+  0.231,
+  0.23,
+  0.228,
+  0.226
+ ],
+ "latency_mean_s": 0.23,
+ "action_stats": {
+  "mean": -0.008167009800672531,
+  "std": 0.33538898825645447,
+  "min": -0.721635639667511,
+  "max": 0.8590975999832153
+ },
+ "first_step_action_dims0-5": [
+  -0.09,
+  -0.147,
+  -0.156,
+  0.037,
+  0.055,
+  -0.704
+ ],
+ "same_input_same_seed": {
+  "mean_abs_diff": 0.0,
+  "max_abs_diff": 0.0
+ },
+ "instruction_red_cube_vs_base": {
+  "mean_abs_diff": 0.210911363363266,
+  "max_abs_diff": 0.8121504187583923
+ },
+ "blank_image_vs_base": {
+  "mean_abs_diff": 0.28257444500923157,
+  "max_abs_diff": 0.7512044906616211
+ },
+ "note": "dummy zero state, same image fed to all 3 cameras, fixed noise seed, outputs post-processor NOT applied (raw model output)"
+}

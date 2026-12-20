@@ -1,0 +1,9 @@
+{
+  "train_rows": 384,
+  "unique_train_names": 384,
+  "test_objects": 36,
+  "normalized_exact_name_overlap": [],
+  "seed": 91030,
+  "labels": "model-labelled",
+  "test_alias_audit": "No egg/brick/bottle/ball/grip-object test aliases intentionally used. Training names denote distinct household items; material vocabulary necessarily overlaps."
+}

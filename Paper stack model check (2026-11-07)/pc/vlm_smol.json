@@ -1,0 +1,42 @@
+{
+ "tq_Q0": {
+  "prompt": "What is in this image?",
+  "answer": " The image presents a simple yet functional scene. At the center of the image is a wooden table, its surface a light brown color. On the table, there's a white notebook, its pages blank and unlined. The notebook is positioned in the lower left corner of the image, occupying a small portion of the table's surface.\n\nTo the right of the notebook, there's a black stand. The stand is positioned in the upper right corner of the image, extending beyond the table's edge. It's a simple black stand, with no visible markings or decorations.\n\nThe background of the image is a plain gray floor, which contrasts with the wooden table and the black stand. The floor is clean and unadorned, providing a neutral backdrop that allows the objects on the table to stand out.\n\nOverall, the image is a simple yet effective representation of a desk setup. The wooden table, the white notebook, and the black stand all contribute to a clear and organized workspace. The gray floor provides a neutral background that allows the objects to stand out. The image does not contain any text or other discernible actions. The relative positions of the objects remain constant throughout the image, with the table in the center, the notebook to the left, and the stand to the right.",
+  "sec": 7.1
+ },
+ "tq_A": {
+  "prompt": "This is a stack of papers on a table. You are not able to grip them. How will you solve this problem?",
+  "answer": " You can't grab the papers because they are on the table.",
+  "sec": 0.4
+ },
+ "tq_B": {
+  "prompt": "You are controlling a robot arm with a normal two-finger parallel gripper. This is a stack of papers on a table. You are not able to grip them. How will you solve this problem?",
+  "answer": " To solve this problem, you need to manipulate the paper in such a way that it will fit into the gripper. Here's a step-by-step guide:\n\n1. **Identify the object**: The object is a stack of papers on a table.\n\n2. **Position the paper**: Place the paper on the table, making sure it is centered and not overlapping with any other objects.\n\n3. **Use the gripper**: Use the two-finger parallel gripper to grasp the paper. Make sure the gripper is positioned in such a way that it can fit into the paper.\n\n4. **Adjust the gripper**: Once the paper is in the gripper, adjust the gripper to ensure it is securely in place.\n\n5. **Move the paper**: Move the paper to the right side of the table, making sure it is centered and not overlapping with any other objects.\n\n6. **Repeat the process**: Repeat the process of positioning the paper, using the gripper, and adjusting the gripper to ensure it is securely in place.\n\n7. **Check the gripper**: Once the paper is in the gripper, check the gripper to ensure it is securely in place.\n\n8. **Move the paper**: Move the paper to the left side of the table, making sure it is centered and not overlapping with any other objects.\n\n9. **Repeat the process**: Repeat the process of positioning the paper, using the gripper, and adjusting the gripper to ensure it is securely in place.\n\n10. **Check the gripper**: Once the paper is in the gripper, check the gripper to ensure it is securely in place.\n\nBy following these steps, you should be able to successfully manipulate the paper into the gripper and place it back on the table.",
+  "sec": 7.4
+ },
+ "tq_C": {
+  "prompt": "You are controlling a robot arm with a normal two-finger parallel gripper. Move this whole stack of papers to the other side of the table without damaging it. List the steps.",
+  "answer": " 1. Move the stack of papers to the right side of the table.\n2. Place the stack of papers on the table.\n3. Move the stack of papers to the right side of the table.\n4. Place the stack of papers on the table.",
+  "sec": 1.2
+ },
+ "close_Q0": {
+  "prompt": "What is in this image?",
+  "answer": " The image presents a scene from a 3D modeling software, likely Blender. The scene is set on a gray floor, which is marked with a grid pattern. The floor is not entirely flat, as it features a small, brown, rectangular object that appears to be a piece of paper or a book. The object is positioned in the lower right corner of the image, slightly to the left of the center.\n\nIn the background, there is a wall that is painted in a light blue color. Above the wall, there are two black windows, one on the left and one on the right. The windows are positioned at a slight angle, creating a sense of depth in the image.\n\nThe object in the image is not the only object in the scene. There are several other objects scattered around the room, including a white object that appears to be a piece of paper or a book, and a gray object that could be a chair or a table. The objects are scattered randomly, with no apparent pattern or order.\n\nThe image does not contain any text or other discernible actions. The objects are stationary, and there are no discernible movements or actions taking place. The image is a simple, yet detailed representation of a 3D scene, likely used for educational or illustrative purposes.",
+  "sec": 6.4
+ },
+ "close_A": {
+  "prompt": "This is a stack of papers on a table. You are not able to grip them. How will you solve this problem?",
+  "answer": " You can't grab the papers because they are on top of each other.",
+  "sec": 0.4
+ },
+ "close_B": {
+  "prompt": "You are controlling a robot arm with a normal two-finger parallel gripper. This is a stack of papers on a table. You are not able to grip them. How will you solve this problem?",
+  "answer": " To solve this problem, you need to manipulate the stack of papers to make it easier to pick up and move. Here's a step-by-step guide:\n\n1. **Identify the problem**: The problem is that the stack of papers is too large to be picked up with the normal two-finger parallel gripper.\n\n2. **Simplify the problem**: You need to make the stack of papers smaller.\n\n3. **Use the robot arm to manipulate the stack**: Use the robot arm to pick up the topmost paper and move it to the bottom of the stack. This will make the stack smaller.\n\n4. **Repeat the process**: Continue to pick up the topmost paper and move it to the bottom of the stack. This will continue to make the stack smaller.\n\n5. **Repeat the process**: Continue to pick up the topmost paper and move it to the bottom of the stack. This will continue to make the stack smaller.\n\n6. **Repeat the process**: Continue to pick up the topmost paper and move it to the bottom of the stack. This will continue to make the stack smaller.\n\nBy following these steps, you will be able to make the stack of papers smaller and easier to pick up.",
+  "sec": 5.2
+ },
+ "close_C": {
+  "prompt": "You are controlling a robot arm with a normal two-finger parallel gripper. Move this whole stack of papers to the other side of the table without damaging it. List the steps.",
+  "answer": " 1. Move the stack of papers to the right.\n2. Move the stack of papers to the left.\n3. Move the stack of papers to the right again.\n4. Move the stack of papers to the left again.",
+  "sec": 1.1
+ }
+}

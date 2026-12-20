@@ -1,0 +1,32 @@
+Traceback (most recent call last):
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/run_all.py", line 56, in main
+    run_material(spec,obs,out)
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/material_layer.py", line 13, in run_material
+    from sentence_transformers import SentenceTransformer
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/sentence_transformers/__init__.py", line 10, in <module>
+    from sentence_transformers.backend import (
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/sentence_transformers/backend/__init__.py", line 5, in <module>
+    from .quantize import export_dynamic_quantized_onnx_model, export_static_quantized_openvino_model
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/sentence_transformers/backend/quantize.py", line 7, in <module>
+    from sentence_transformers.util import disable_datasets_caching, is_datasets_available
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/sentence_transformers/util/__init__.py", line 5, in <module>
+    from .distributed import all_gather, all_gather_padded, all_gather_with_grad, get_rank, get_world_size
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/sentence_transformers/util/distributed.py", line 15, in <module>
+    from .tensor import _move_tensors_to_cpu, _move_tensors_to_device
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/sentence_transformers/util/tensor.py", line 7, in <module>
+    from scipy.sparse import coo_matrix
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/__init__.py", line 315, in <module>
+    from . import csgraph
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/csgraph/__init__.py", line 187, in <module>
+    from ._laplacian import laplacian
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/csgraph/_laplacian.py", line 7, in <module>
+    from scipy.sparse.linalg import LinearOperator
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/linalg/__init__.py", line 134, in <module>
+    from ._eigen import *
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/linalg/_eigen/__init__.py", line 11, in <module>
+    from ._svds import svds
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/linalg/_eigen/_svds.py", line 10, in <module>
+    from scipy.sparse.linalg._svdp import _svdp
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/linalg/_svdp.py", line 23, in <module>
+    from ._propack import _spropack  # type: ignore[attr-defined]
+ImportError: dlopen(/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/linalg/_propack/_spropack.cpython-310-darwin.so, 0x0002): tried: '/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/linalg/_propack/_spropack.cpython-310-darwin.so' (section '__DATA/__thread_bss' has a zero-fill section type, but offset field is not zero), '/System/Volumes/Preboot/Cryptexes/OS/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/linalg/_propack/_spropack.cpython-310-darwin.so' (no such file), '/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/linalg/_propack/_spropack.cpython-310-darwin.so' (section '__DATA/__thread_bss' has a zero-fill section type, but offset field is not zero)

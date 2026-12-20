@@ -1,0 +1,19 @@
+WARNING: The directory '/Users/jsidharth/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Found existing installation: sentence-transformers 6.2.0
+Uninstalling sentence-transformers-6.2.0:
+  Successfully uninstalled sentence-transformers-6.2.0
+Found existing installation: scikit-learn 1.7.2
+Uninstalling scikit-learn-1.7.2:
+  Successfully uninstalled scikit-learn-1.7.2
+Found existing installation: scipy 1.15.3
+Uninstalling scipy-1.15.3:
+  Successfully uninstalled scipy-1.15.3
+Found existing installation: joblib 1.6.0
+Uninstalling joblib-1.6.0:
+  Successfully uninstalled joblib-1.6.0
+Found existing installation: cloudpickle 3.1.2
+Uninstalling cloudpickle-3.1.2:
+  Successfully uninstalled cloudpickle-3.1.2
+Found existing installation: threadpoolctl 3.7.0
+Uninstalling threadpoolctl-3.7.0:
+  Successfully uninstalled threadpoolctl-3.7.0

@@ -1,0 +1,13 @@
+**Wait on the arm; build the instrumented squeeze rig now.** As of 7 November 2026, that best serves your research and deadlines.
+
+Your bottleneck is trustworthy, synchronized camera–force–position–damage data. An arm adds motion but does not automatically supply calibrated contact force or unattended collection. The unverified 72.8% simulation result cannot establish real paper friction, slip or damage thresholds. Testing “all simulators” should not delay physical measurements.
+
+Proceed with the ₹9,317 rig after checking its sensing and logging completeness; add a multimeter. Record repeatable force–displacement trials with the C270, then establish a usable grip window. Buy the arm after that milestone. At your quoted prices, rig plus arm already totals ₹27,017–29,017, before extras—well above ₹15,000.
+
+**Verified:** official LeRobot documentation specifies six STS3215 follower motors and assembly/calibration work. I could not verify your exact Indian kit’s price or 200 g payload; do not treat either as established. [Official SO-101 documentation](https://huggingface.co/docs/lerobot/so101)
+
+**What would change my answer:**
+
+- Separate funding beyond ₹15,000 and someone handling integration during applications.
+- Demonstrated calibrated force sensing, reliable resets and supervised endurance runs on the exact arm.
+- Rig data showing that lifting dynamics are now the limiting uncertainty.

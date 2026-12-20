@@ -1,0 +1,11 @@
+{
+  "seed": 20261030,
+  "trials": 10,
+  "prompt": "Estimate physical properties for a two-finger robot grasp, using only this object name and bounding-box size.\nObject: {name}\nSize (width, depth, height; metres): {width_m}, {depth_m}, {height_m}\nReturn exactly one JSON object with four positive numeric values, no prose:\n{{\"mass_kg\": <total carried mass in kg>, \"mu\": <sliding friction coefficient against rubber pads>, \"stiffness_N_per_m\": <effective squeeze stiffness in N/m>, \"max_safe_squeeze_N\": <maximum safe normal force PER FINGER in N>}}\nUse everyday physical knowledge. For a handle, include the whole carried object's mass. For hidden contents or material, estimate a typical instance. Do not output ranges, units, or comments. Stiffness must be positive even for rigid objects.",
+  "max_tokens": 160,
+  "objects_sha256": "e926ddf3ad87eda240acbf00067110e15b388fe70a1febd8c9e1a33b090cc57e",
+  "model_manifest_sha256": "87e32cfa578605d0853d84ab5cdecc5a429b4fc1e745a6afdf2ab1214c7b76dd",
+  "material_training.csv_sha256": "75b30b95b8b09951eb56913f6cfea5bdadc0e71712999d7335badf76d6449b8a",
+  "material_classes.csv_sha256": "fc6478b4f2b9f98f260f5ad316b074c1515f55741f1de8dcb0366e8e1b24926e",
+  "material_test_labels.csv_sha256": "53faa52979bbfbeb4556303f1e67421ddfdfa68707a618f1c05b2989ac316fef"
+}

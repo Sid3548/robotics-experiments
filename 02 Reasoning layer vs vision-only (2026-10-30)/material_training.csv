@@ -1,0 +1,385 @@
+name,width_m,depth_m,height_m,material_class,label_source,size_source
+foam earplug,0.061,0.053,0.039,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam packing peanut,0.063,0.108,0.039,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam knee pad,0.071,0.065,0.028,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam microphone windscreen,0.122,0.088,0.052,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam paint roller,0.103,0.051,0.02,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam hair roller,0.135,0.096,0.052,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam pool noodle segment,0.05,0.08,0.02,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam sandal insert,0.124,0.072,0.047,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam door seal,0.07,0.063,0.024,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam polishing pad,0.089,0.101,0.026,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam cosmetic wedge,0.115,0.093,0.049,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam draft stopper,0.11,0.058,0.027,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam camping cushion,0.13,0.096,0.022,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam wrist rest,0.11,0.053,0.051,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam yoga block,0.098,0.087,0.025,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam dish drying mat,0.121,0.104,0.053,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam weatherstrip,0.1,0.04,0.038,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam corner protector,0.05,0.073,0.036,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam exercise mat roll,0.065,0.052,0.043,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam craft sheet,0.107,0.04,0.035,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam filter insert,0.131,0.069,0.05,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam sleep mask,0.135,0.076,0.031,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam mailing insert,0.137,0.088,0.02,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+foam pet bed cushion,0.057,0.088,0.046,foam_sponge,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+silken custard square,0.104,0.1,0.045,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+mashed potato scoop,0.075,0.107,0.022,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cooked polenta slice,0.052,0.069,0.045,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steamed dumpling,0.054,0.038,0.036,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+soft cheese wedge,0.093,0.1,0.048,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+gelatin dessert cube,0.079,0.069,0.052,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+marshmallow,0.072,0.086,0.021,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+butter pat,0.06,0.057,0.039,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ripe brie portion,0.101,0.107,0.035,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cooked gnocchi,0.078,0.066,0.02,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+soft cheesecake portion,0.051,0.091,0.018,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steamed rice cake,0.105,0.045,0.022,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+fluffy omelet piece,0.088,0.066,0.019,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+mochi sweet,0.038,0.076,0.029,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+soft fudge square,0.095,0.105,0.019,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+chilled mousse portion,0.098,0.082,0.033,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cooked ravioli,0.067,0.083,0.035,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+soft pudding portion,0.102,0.066,0.04,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cream cheese block,0.09,0.106,0.044,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cooked potato chunk,0.083,0.047,0.048,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+fresh paneer cube,0.051,0.055,0.019,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+soft biscuit dough,0.091,0.096,0.05,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+uncooked pastry dough,0.047,0.058,0.028,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+soft jelly candy,0.088,0.09,0.035,soft_food,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ripe peach,0.057,0.105,0.062,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ripe plum,0.08,0.09,0.071,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ripe nectarine,0.082,0.042,0.05,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ripe apricot,0.085,0.064,0.037,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ripe pear,0.049,0.039,0.043,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ripe mango,0.048,0.073,0.082,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ripe papaya slice,0.036,0.063,0.077,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ripe kiwi,0.1,0.063,0.084,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+strawberry,0.04,0.097,0.071,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+blackberry,0.104,0.049,0.045,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+blueberry,0.103,0.043,0.062,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+mulberry,0.068,0.052,0.069,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ripe fig,0.107,0.083,0.045,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ripe guava,0.101,0.094,0.056,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ripe persimmon,0.076,0.098,0.069,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ripe passion fruit pulp pouch,0.095,0.087,0.05,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+lychee flesh,0.102,0.063,0.054,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+peeled melon slice,0.1,0.078,0.081,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ripe cherry,0.063,0.052,0.064,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ripe grape cluster,0.052,0.098,0.086,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+soft date,0.098,0.1,0.044,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ripe starfruit,0.07,0.046,0.086,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ripe dragonfruit slice,0.097,0.05,0.069,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ripe jackfruit pod,0.093,0.063,0.04,soft_fruit,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+green apple,0.099,0.083,0.089,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+unripe pear,0.1,0.087,0.057,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+small potato,0.084,0.094,0.078,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+sweet potato,0.095,0.084,0.077,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+carrot,0.082,0.086,0.089,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+beetroot,0.104,0.096,0.043,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+turnip,0.096,0.048,0.075,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+parsnip,0.068,0.069,0.107,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+radish,0.049,0.094,0.056,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cucumber,0.084,0.077,0.118,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+zucchini,0.077,0.053,0.075,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bell pepper,0.1,0.053,0.061,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+small eggplant,0.039,0.102,0.052,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+broccoli stalk,0.069,0.104,0.102,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cauliflower floret,0.097,0.045,0.052,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+corn cob,0.053,0.057,0.118,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ginger root,0.092,0.08,0.081,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+onion,0.05,0.084,0.101,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+garlic bulb,0.089,0.037,0.091,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+lemon,0.081,0.107,0.077,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+lime,0.093,0.041,0.05,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+pomegranate,0.1,0.067,0.074,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+unripe plantain,0.073,0.105,0.061,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+small butternut squash,0.106,0.072,0.091,firm_fruit_veg,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cardboard cereal carton,0.139,0.103,0.033,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cardboard tissue carton,0.085,0.102,0.045,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cardboard gift box,0.07,0.076,0.02,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cardboard coaster,0.109,0.17,0.033,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cardboard bookmark,0.165,0.12,0.035,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+paper envelope,0.127,0.088,0.043,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+paper napkin stack,0.146,0.1,0.025,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+folded paper fan,0.167,0.152,0.047,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+paper party hat,0.128,0.124,0.048,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+paper greeting card,0.169,0.114,0.053,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+paper shopping sack,0.123,0.124,0.05,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+paper filter cone,0.096,0.111,0.034,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+paper muffin liner,0.138,0.177,0.035,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+paper origami crane,0.118,0.105,0.049,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+paper index card stack,0.089,0.106,0.028,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+paper receipt roll,0.078,0.13,0.042,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cardboard mailing tube,0.167,0.1,0.024,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cardboard sleeve,0.116,0.136,0.042,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cardboard puzzle piece,0.173,0.077,0.05,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cardboard drink carrier,0.097,0.07,0.025,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+paper cupcake wrapper,0.062,0.153,0.03,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+paper lampshade,0.134,0.125,0.037,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+paper tissue bundle,0.106,0.115,0.04,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cardboard packaging corner,0.176,0.174,0.051,paper_cardboard,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+empty plastic yogurt tub,0.048,0.093,0.061,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+empty plastic detergent jug,0.078,0.076,0.135,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+empty plastic food tray,0.063,0.083,0.086,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+empty plastic takeaway tub,0.111,0.113,0.109,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+empty plastic plant pot,0.057,0.112,0.17,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic disposable plate,0.042,0.09,0.164,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic funnel,0.065,0.051,0.064,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic measuring jug,0.084,0.111,0.114,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic watering can,0.091,0.117,0.075,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic clamshell package,0.08,0.122,0.11,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic blister pack,0.058,0.096,0.077,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic storage bin,0.101,0.1,0.152,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic bucket,0.093,0.053,0.123,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic laundry scoop,0.047,0.096,0.088,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic colander,0.072,0.073,0.109,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic pill container,0.08,0.083,0.13,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic zip pouch,0.094,0.074,0.135,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic produce punnet,0.088,0.12,0.123,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic deli tub,0.064,0.049,0.096,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic toothbrush cover,0.089,0.048,0.156,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic soap dish,0.066,0.061,0.097,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic seedling tray,0.055,0.049,0.157,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic dustpan,0.118,0.083,0.063,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic hanging basket,0.105,0.092,0.12,plastic_thin_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic comb,0.043,0.039,0.139,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic ruler,0.028,0.044,0.141,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic chess knight,0.056,0.04,0.169,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic domino,0.045,0.028,0.101,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic toy building block,0.03,0.057,0.061,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic door wedge,0.036,0.055,0.161,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic cable clip,0.048,0.04,0.108,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic guitar pick,0.059,0.052,0.079,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic hairbrush body,0.044,0.061,0.149,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic clothes peg,0.06,0.07,0.094,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic measuring spoon,0.069,0.048,0.061,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic sewing thimble,0.045,0.035,0.143,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic wall plug,0.038,0.028,0.172,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic spatula,0.034,0.049,0.152,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic crochet hook,0.069,0.06,0.162,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic curtain ring,0.054,0.03,0.12,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic cabinet knob,0.047,0.04,0.119,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic scraper,0.066,0.046,0.121,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic cutlery fork,0.047,0.031,0.146,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic toy figurine,0.032,0.039,0.064,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic game token,0.062,0.027,0.133,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic wheel spacer,0.069,0.068,0.074,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic drain stopper,0.038,0.046,0.11,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+plastic pegboard hook,0.071,0.043,0.088,plastic_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass jam jar,0.118,0.106,0.091,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass vase,0.046,0.068,0.167,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass perfume vial,0.091,0.123,0.098,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass candle holder,0.089,0.045,0.1,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass ashtray,0.047,0.05,0.071,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass lens,0.056,0.058,0.098,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass prism,0.05,0.102,0.065,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass paperweight,0.065,0.077,0.073,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass photo frame pane,0.054,0.075,0.106,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass marble,0.107,0.075,0.11,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass light bulb,0.077,0.119,0.106,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass ornament,0.123,0.108,0.169,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass butter dish,0.123,0.103,0.163,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass sugar bowl,0.1,0.058,0.078,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass carafe,0.107,0.106,0.084,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass tea saucer,0.084,0.084,0.063,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass casserole lid,0.076,0.104,0.144,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass spice jar,0.102,0.078,0.072,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass pipette,0.118,0.102,0.159,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass test tube,0.051,0.07,0.159,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass aquarium ornament,0.085,0.08,0.147,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass dessert bowl,0.086,0.045,0.16,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass measuring cylinder,0.085,0.103,0.175,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+glass flower frog,0.065,0.044,0.078,glass,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic dinner plate,0.072,0.134,0.03,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic saucer,0.124,0.054,0.059,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic soup bowl,0.142,0.143,0.027,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic ramekin,0.119,0.081,0.072,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic tile,0.121,0.069,0.032,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic trivet,0.124,0.142,0.033,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic incense holder,0.111,0.126,0.068,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic teapot lid,0.077,0.103,0.029,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic vase,0.142,0.099,0.052,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic flowerpot,0.114,0.062,0.057,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic spoon rest,0.086,0.053,0.039,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic figurine,0.137,0.049,0.062,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic cabinet knob,0.082,0.111,0.045,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic chopstick rest,0.053,0.067,0.06,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic pestle,0.136,0.052,0.047,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic mortar,0.108,0.13,0.069,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic pie dish,0.112,0.101,0.052,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic napkin ring,0.058,0.052,0.055,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic soap tray,0.095,0.111,0.034,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic sugar bowl,0.085,0.048,0.068,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic eggcup,0.13,0.057,0.059,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic tart pan,0.141,0.061,0.029,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic butter dish,0.1,0.08,0.029,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+ceramic aroma diffuser,0.102,0.074,0.069,ceramic,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden coaster,0.083,0.047,0.032,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden spoon,0.136,0.051,0.018,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden spatula,0.113,0.071,0.025,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden toy cube,0.095,0.031,0.031,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden clothes peg,0.14,0.024,0.018,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden dowel,0.053,0.051,0.043,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden pencil,0.08,0.027,0.042,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden rolling pin,0.05,0.052,0.042,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden chopstick,0.137,0.056,0.025,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden curtain ring,0.133,0.07,0.039,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden cabinet knob,0.104,0.055,0.035,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden door wedge,0.086,0.052,0.02,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden picture frame,0.096,0.071,0.02,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden cutting board,0.06,0.043,0.028,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden chess rook,0.138,0.043,0.034,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden hairbrush body,0.087,0.025,0.037,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden butter paddle,0.14,0.049,0.039,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden craft stick,0.143,0.028,0.037,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden thread spool,0.085,0.068,0.026,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden napkin ring,0.084,0.038,0.03,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden incense holder,0.121,0.057,0.018,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden drawer pull,0.116,0.055,0.036,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden tea scoop,0.054,0.046,0.036,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wooden lid,0.094,0.06,0.04,wood,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steel wrench,0.067,0.021,0.133,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steel bolt,0.07,0.034,0.12,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steel hex nut,0.033,0.018,0.124,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steel washer,0.075,0.035,0.074,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steel screwdriver shaft,0.053,0.037,0.11,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steel nail,0.057,0.019,0.081,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steel hinge,0.065,0.042,0.089,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steel doorstop,0.059,0.051,0.088,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steel hook,0.059,0.019,0.126,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steel padlock,0.052,0.023,0.121,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+iron horseshoe,0.07,0.054,0.117,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+iron stove trivet,0.065,0.025,0.064,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+iron paperweight,0.033,0.035,0.113,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+iron machine key,0.077,0.028,0.109,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steel sewing needle,0.035,0.049,0.087,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steel chisel,0.077,0.022,0.058,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steel punch,0.037,0.031,0.144,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steel file,0.089,0.021,0.104,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steel socket,0.034,0.03,0.065,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steel clamp jaw,0.08,0.02,0.108,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steel chain link,0.082,0.029,0.128,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steel bearing race,0.075,0.034,0.069,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steel anchor bracket,0.056,0.025,0.132,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+solid brass cabinet knob,0.065,0.019,0.136,metal_solid,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+empty aluminum beverage can,0.075,0.051,0.126,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+empty steel food can,0.058,0.081,0.099,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+empty metal biscuit tin,0.083,0.121,0.122,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+empty metal tea caddy,0.058,0.048,0.147,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+aluminum foil tray,0.104,0.067,0.074,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+aluminum tart mold,0.108,0.088,0.156,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+thin steel funnel,0.082,0.099,0.09,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+thin metal measuring jug,0.058,0.069,0.084,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+metal mesh strainer,0.059,0.079,0.144,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+metal watering can,0.125,0.109,0.091,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+hollow steel tube,0.088,0.061,0.165,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+metal lampshade,0.046,0.103,0.083,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+metal cookie cutter,0.119,0.114,0.178,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+aluminum cup,0.077,0.109,0.169,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+thin brass bell,0.099,0.054,0.139,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+metal travel mug,0.048,0.118,0.118,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+metal pie pan,0.086,0.125,0.145,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+steel empty spice tin,0.063,0.079,0.135,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+metal sieve,0.11,0.084,0.078,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+metal pail,0.097,0.072,0.095,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+aluminum camping bowl,0.084,0.072,0.12,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+thin steel ladle,0.066,0.109,0.153,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+metal dustpan,0.088,0.074,0.124,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+hollow metal curtain rod,0.046,0.064,0.16,metal_hollow,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+walnut shell,0.045,0.065,0.033,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+pistachio shell,0.054,0.055,0.053,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+peanut shell,0.035,0.068,0.039,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+hazelnut shell,0.038,0.072,0.025,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+pecan shell,0.061,0.036,0.034,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+almond shell,0.065,0.028,0.046,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+macadamia shell,0.029,0.053,0.055,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+acorn shell,0.056,0.042,0.032,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+chestnut shell,0.038,0.053,0.067,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+coconut shell shard,0.063,0.034,0.033,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+dried sea urchin shell,0.057,0.057,0.025,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+empty snail shell,0.071,0.053,0.057,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+empty clam shell,0.026,0.025,0.047,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+empty mussel shell,0.047,0.057,0.039,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+empty oyster shell,0.026,0.063,0.037,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+scallop shell,0.055,0.072,0.059,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+dried crab shell,0.031,0.054,0.071,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+dried prawn shell,0.04,0.052,0.064,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+hollow chocolate ornament,0.067,0.041,0.048,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+sugar candy shell,0.024,0.029,0.026,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+meringue shell,0.063,0.051,0.025,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wafer cone,0.044,0.065,0.044,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+crisp fortune cookie,0.045,0.028,0.054,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+dried seed pod,0.033,0.052,0.046,brittle_shell,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cotton washcloth,0.066,0.086,0.069,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cotton sock,0.124,0.112,0.043,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wool mitten,0.123,0.117,0.039,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+wool scarf,0.109,0.069,0.052,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+felt coaster,0.082,0.102,0.042,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+fleece headband,0.048,0.062,0.05,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cotton oven mitt,0.08,0.11,0.063,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+silk handkerchief,0.121,0.072,0.03,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+linen napkin,0.142,0.1,0.048,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+knitted wool cap,0.127,0.075,0.049,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+small plush cushion,0.077,0.106,0.029,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+velvet pouch,0.14,0.138,0.071,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+canvas pencil pouch,0.115,0.075,0.03,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+denim patch,0.079,0.071,0.037,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cotton wristband,0.113,0.096,0.055,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+fleece bootie,0.076,0.127,0.051,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+crocheted doily,0.082,0.087,0.056,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+fabric scrunchie,0.107,0.083,0.044,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+felt toy star,0.103,0.098,0.059,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cotton potholder,0.06,0.055,0.055,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+knitted dishcloth,0.141,0.141,0.033,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+soft fabric wallet,0.108,0.049,0.052,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+cloth reusable mask,0.085,0.14,0.026,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+quilted eyeglass pouch,0.09,0.068,0.037,fabric_plush,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of lentils,0.105,0.122,0.163,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of dried beans,0.091,0.124,0.112,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of quinoa,0.087,0.118,0.085,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of couscous,0.067,0.061,0.154,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of oats,0.107,0.124,0.101,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of barley,0.073,0.108,0.165,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of millet,0.126,0.057,0.151,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of cornmeal,0.141,0.063,0.06,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of flour,0.128,0.102,0.127,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of sugar,0.061,0.109,0.065,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of table salt,0.127,0.131,0.174,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of coffee beans,0.121,0.063,0.177,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of ground coffee,0.062,0.06,0.098,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of birdseed,0.131,0.073,0.113,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of sunflower seeds,0.134,0.08,0.106,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of pumpkin seeds,0.065,0.111,0.149,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of sesame seeds,0.08,0.117,0.17,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of dried peas,0.135,0.125,0.141,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of popcorn kernels,0.078,0.05,0.149,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of dry pet kibble,0.137,0.086,0.142,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of potting gravel,0.122,0.106,0.132,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of play sand,0.06,0.052,0.104,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of craft beads,0.097,0.107,0.133,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+bag of dried chickpeas,0.109,0.061,0.077,granular_bag,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+carton of milk,0.063,0.076,0.165,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+carton of orange juice,0.06,0.072,0.066,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+jug of lemonade,0.125,0.092,0.084,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+jug of iced tea,0.104,0.116,0.118,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+pouch of applesauce,0.056,0.062,0.113,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+pouch of liquid soup,0.124,0.06,0.096,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+sealed tub of yogurt,0.07,0.099,0.066,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+jar of honey,0.114,0.082,0.176,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+jar of maple syrup,0.113,0.06,0.142,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+can of coconut milk,0.079,0.103,0.112,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+can of condensed milk,0.076,0.085,0.149,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+can of sparkling soda,0.073,0.057,0.084,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+tin of olive oil,0.06,0.123,0.131,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+tub of liquid detergent,0.103,0.064,0.133,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+carton of vegetable stock,0.122,0.104,0.179,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+pouch of cooking sauce,0.046,0.098,0.093,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+jar of jam,0.123,0.062,0.139,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+jar of molasses,0.044,0.094,0.131,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+can of fruit juice,0.123,0.076,0.07,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+tub of cream,0.055,0.057,0.18,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+carton of kefir,0.083,0.086,0.136,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+can of iced coffee,0.057,0.086,0.075,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+sealed cup of kefir,0.098,0.052,0.082,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions
+pouch of fruit puree,0.113,0.07,0.079,liquid_filled_container,model-labelled: Codex author knowledge,synthetic estimated box dimensions

@@ -1,0 +1,38 @@
+W1030 23:59:56.446093 29249 .venv/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:03<17:09,  3.05s/it]Loading weights:  51%|█████     | 171/338 [00:03<00:02, 65.98it/s]Loading weights:  57%|█████▋    | 194/338 [00:04<00:02, 58.65it/s]Loading weights:  62%|██████▏   | 208/338 [00:04<00:02, 50.16it/s]Loading weights:  65%|██████▍   | 219/338 [00:04<00:02, 49.94it/s]Loading weights:  68%|██████▊   | 231/338 [00:05<00:02, 51.35it/s]Loading weights:  71%|███████   | 239/338 [00:05<00:01, 52.59it/s]Loading weights:  73%|███████▎  | 246/338 [00:05<00:01, 48.79it/s]Loading weights:  75%|███████▌  | 255/338 [00:05<00:01, 50.77it/s]Loading weights:  79%|███████▉  | 267/338 [00:05<00:01, 50.62it/s]Loading weights:  83%|████████▎ | 279/338 [00:06<00:01, 47.90it/s]Loading weights:  86%|████████▌ | 291/338 [00:06<00:01, 44.56it/s]Loading weights:  90%|████████▉ | 303/338 [00:06<00:00, 46.08it/s]Loading weights:  93%|█████████▎| 315/338 [00:07<00:00, 42.09it/s]Loading weights:  97%|█████████▋| 327/338 [00:07<00:00, 44.24it/s]Loading weights: 100%|██████████| 338/338 [00:07<00:00, 46.27it/s]
+Qwen2.5-1.5B-Instruct paper_airplane: JSON OK 25.50s
+Qwen2.5-1.5B-Instruct paper_cup: JSON OK 31.71s
+Qwen2.5-1.5B-Instruct dried_yuba: JSON OK 25.42s
+Qwen2.5-1.5B-Instruct raspberry: JSON OK 20.78s
+Qwen2.5-1.5B-Instruct hard_taco: JSON OK 21.56s
+Qwen2.5-1.5B-Instruct mandarin: JSON OK 21.53s
+Qwen2.5-1.5B-Instruct stuffed_toy: JSON OK 25.06s
+Qwen2.5-1.5B-Instruct cup_water: JSON OK 19.99s
+Qwen2.5-1.5B-Instruct bag_noodles: JSON OK 19.51s
+Qwen2.5-1.5B-Instruct avocado: JSON OK 18.60s
+Qwen2.5-1.5B-Instruct spray_bottle: JSON OK 20.15s
+Qwen2.5-1.5B-Instruct bag_rice: JSON OK 23.76s
+Qwen2.5-1.5B-Instruct sponge: JSON OK 29.92s
+Qwen2.5-1.5B-Instruct egg_raw: JSON OK 20.34s
+Qwen2.5-1.5B-Instruct egg_boiled: JSON OK 20.34s
+Qwen2.5-1.5B-Instruct tofu: JSON OK 17.63s
+Qwen2.5-1.5B-Instruct bread: JSON OK 18.54s
+Qwen2.5-1.5B-Instruct chips_bag: JSON OK 29.75s
+Qwen2.5-1.5B-Instruct banana: JSON OK 29.29s
+Qwen2.5-1.5B-Instruct tomato: JSON OK 27.52s
+Qwen2.5-1.5B-Instruct stress_ball: JSON OK 26.38s
+Qwen2.5-1.5B-Instruct pen: JSON OK 40.62s
+Qwen2.5-1.5B-Instruct knife: JSON OK 41.84s
+Qwen2.5-1.5B-Instruct bottle_empty: JSON OK 90.41s
+Qwen2.5-1.5B-Instruct dumbbell: JSON OK 26.50s
+Qwen2.5-1.5B-Instruct brick_real: JSON OK 17.66s
+Qwen2.5-1.5B-Instruct brick_foam: JSON OK 17.66s
+Qwen2.5-1.5B-Instruct opaque_empty: JSON OK 20.60s
+Qwen2.5-1.5B-Instruct opaque_full: JSON OK 20.60s
+Qwen2.5-1.5B-Instruct ball_hollow: JSON OK 38.44s
+Qwen2.5-1.5B-Instruct ball_solid: JSON OK 38.44s
+Qwen2.5-1.5B-Instruct pan_handle: JSON OK 40.16s
+Qwen2.5-1.5B-Instruct soap: JSON OK 53.49s
+Qwen2.5-1.5B-Instruct wet_glass: JSON OK 18.72s
+Qwen2.5-1.5B-Instruct ice_cube: JSON OK 19.45s
+Qwen2.5-1.5B-Instruct water_1l: FALLBACK 30.73s

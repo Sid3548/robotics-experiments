@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "repo": "StentorLabs/Stentor-30M-Instruct",
+  "revision": "25746d4ee9ce83dc7296f8757f02b5663c112f0f",
+  "device": "cpu",
+  "dtype": "float32",
+  "parameter_count": 30419712,
+  "load_s": 0.7356369580011233
+}

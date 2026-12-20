@@ -1,0 +1,111 @@
+Traceback (most recent call last):
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/run_all.py", line 60, in main
+    else:estimate_model(spec,obs,out)
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/inference.py", line 76, in estimate_model
+    from transformers import AutoTokenizer,AutoModelForCausalLM
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/transformers/utils/import_utils.py", line 2600, in __getattr__
+    module = self._get_module(self._class_to_module[name])
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/transformers/utils/import_utils.py", line 2831, in _get_module
+    raise e
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/transformers/utils/import_utils.py", line 2829, in _get_module
+    return importlib.import_module("." + module_name, self.__name__)
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/transformers/models/auto/tokenization_auto.py", line 38, in <module>
+    from .auto_factory import _LazyAutoMapping
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 41, in <module>
+    from ...generation import GenerationMixin
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/transformers/utils/import_utils.py", line 2600, in __getattr__
+    module = self._get_module(self._class_to_module[name])
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/transformers/utils/import_utils.py", line 2831, in _get_module
+    raise e
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/transformers/utils/import_utils.py", line 2829, in _get_module
+    return importlib.import_module("." + module_name, self.__name__)
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/transformers/generation/utils.py", line 60, in <module>
+    from .candidate_generator import (
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/transformers/generation/candidate_generator.py", line 31, in <module>
+    from sklearn.metrics import roc_curve
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/sklearn/__init__.py", line 73, in <module>
+    from .base import clone  # noqa: E402
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/sklearn/base.py", line 20, in <module>
+    from .utils._missing import is_scalar_nan
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/sklearn/utils/__init__.py", line 9, in <module>
+    from ._chunking import gen_batches, gen_even_slices
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/sklearn/utils/_chunking.py", line 11, in <module>
+    from ._param_validation import Interval, validate_params
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/sklearn/utils/_param_validation.py", line 14, in <module>
+    from scipy.sparse import csr_matrix, issparse
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/__init__.py", line 315, in <module>
+    from . import csgraph
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/csgraph/__init__.py", line 187, in <module>
+    from ._laplacian import laplacian
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/csgraph/_laplacian.py", line 7, in <module>
+    from scipy.sparse.linalg import LinearOperator
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/linalg/__init__.py", line 134, in <module>
+    from ._eigen import *
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/linalg/_eigen/__init__.py", line 11, in <module>
+    from ._svds import svds
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/linalg/_eigen/_svds.py", line 10, in <module>
+    from scipy.sparse.linalg._svdp import _svdp
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/linalg/_svdp.py", line 23, in <module>
+    from ._propack import _spropack  # type: ignore[attr-defined]
+ImportError: dlopen(/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/linalg/_propack/_spropack.cpython-310-darwin.so, 0x0002): tried: '/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/linalg/_propack/_spropack.cpython-310-darwin.so' (section '__DATA/__thread_bss' has a zero-fill section type, but offset field is not zero), '/System/Volumes/Preboot/Cryptexes/OS/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/linalg/_propack/_spropack.cpython-310-darwin.so' (no such file), '/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/.venv/lib/python3.10/site-packages/scipy/sparse/linalg/_propack/_spropack.cpython-310-darwin.so' (section '__DATA/__thread_bss' has a zero-fill section type, but offset field is not zero)
+Traceback (most recent call last):
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/run_all.py", line 60, in main
+    else:estimate_model(spec,obs,out)
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/inference.py", line 81, in estimate_model
+    import mlx.core as mx
+ImportError: [metal::load_device] No Metal device available. This typically occurs in headless, sandboxed, or virtualized macOS sessions where the GPU is not accessible.
+Traceback (most recent call last):
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/run_all.py", line 60, in main
+    else:estimate_model(spec,obs,out)
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/inference.py", line 81, in estimate_model
+    import mlx.core as mx
+ImportError: [metal::load_device] No Metal device available. This typically occurs in headless, sandboxed, or virtualized macOS sessions where the GPU is not accessible.
+Download mlx-community/Qwen2.5-3B-Instruct-4bit/added_tokens.json (605 bytes)
+Download mlx-community/Qwen2.5-3B-Instruct-4bit/config.json (785 bytes)
+Download mlx-community/Qwen2.5-3B-Instruct-4bit/merges.txt (1671853 bytes)
+Download mlx-community/Qwen2.5-3B-Instruct-4bit/model.safetensors (1736293090 bytes)
+Download mlx-community/Qwen2.5-3B-Instruct-4bit/model.safetensors.index.json (66290 bytes)
+Download mlx-community/Qwen2.5-3B-Instruct-4bit/special_tokens_map.json (613 bytes)
+Download mlx-community/Qwen2.5-3B-Instruct-4bit/tokenizer.json (7031673 bytes)
+Download mlx-community/Qwen2.5-3B-Instruct-4bit/tokenizer_config.json (7308 bytes)
+Download mlx-community/Qwen2.5-3B-Instruct-4bit/vocab.json (2776833 bytes)
+Qwen2.5-3B-Instruct-4bit paper_airplane: JSON OK 7.88s
+Qwen2.5-3B-Instruct-4bit paper_cup: JSON OK 4.57s
+Qwen2.5-3B-Instruct-4bit dried_yuba: JSON OK 5.36s
+Qwen2.5-3B-Instruct-4bit raspberry: JSON OK 4.81s
+Qwen2.5-3B-Instruct-4bit hard_taco: JSON OK 5.26s
+Qwen2.5-3B-Instruct-4bit mandarin: JSON OK 5.32s
+Qwen2.5-3B-Instruct-4bit stuffed_toy: JSON OK 5.32s
+Qwen2.5-3B-Instruct-4bit cup_water: JSON OK 5.61s
+Qwen2.5-3B-Instruct-4bit bag_noodles: JSON OK 5.17s
+Qwen2.5-3B-Instruct-4bit avocado: JSON OK 5.09s
+Qwen2.5-3B-Instruct-4bit spray_bottle: JSON OK 5.66s
+Qwen2.5-3B-Instruct-4bit bag_rice: JSON OK 5.11s
+Qwen2.5-3B-Instruct-4bit sponge: JSON OK 5.12s
+Qwen2.5-3B-Instruct-4bit egg_raw: JSON OK 5.53s
+Qwen2.5-3B-Instruct-4bit egg_boiled: JSON OK 5.53s
+Qwen2.5-3B-Instruct-4bit tofu: JSON OK 4.76s
+Qwen2.5-3B-Instruct-4bit bread: JSON OK 5.00s
+Qwen2.5-3B-Instruct-4bit chips_bag: JSON OK 4.85s
+Qwen2.5-3B-Instruct-4bit banana: JSON OK 5.08s
+Qwen2.5-3B-Instruct-4bit tomato: JSON OK 5.34s
+Qwen2.5-3B-Instruct-4bit stress_ball: JSON OK 5.29s
+Qwen2.5-3B-Instruct-4bit pen: JSON OK 5.12s
+Qwen2.5-3B-Instruct-4bit knife: JSON OK 5.01s
+Qwen2.5-3B-Instruct-4bit bottle_empty: JSON OK 4.80s
+Qwen2.5-3B-Instruct-4bit dumbbell: JSON OK 4.81s
+Qwen2.5-3B-Instruct-4bit brick_real: JSON OK 15.11s
+Qwen2.5-3B-Instruct-4bit brick_foam: JSON OK 15.11s
+Qwen2.5-3B-Instruct-4bit opaque_empty: JSON OK 6.85s
+Qwen2.5-3B-Instruct-4bit opaque_full: JSON OK 6.85s
+Qwen2.5-3B-Instruct-4bit ball_hollow: JSON OK 7.32s
+Qwen2.5-3B-Instruct-4bit ball_solid: JSON OK 7.32s
+Qwen2.5-3B-Instruct-4bit pan_handle: JSON OK 6.24s
+Qwen2.5-3B-Instruct-4bit soap: JSON OK 6.14s
+Qwen2.5-3B-Instruct-4bit wet_glass: JSON OK 5.45s
+Qwen2.5-3B-Instruct-4bit ice_cube: JSON OK 4.93s
+Qwen2.5-3B-Instruct-4bit water_1l: JSON OK 4.81s

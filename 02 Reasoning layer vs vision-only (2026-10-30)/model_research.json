@@ -1,0 +1,174 @@
+[
+  {
+    "repo": "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+    "files": [
+      [
+        "config.json",
+        861
+      ],
+      [
+        "generation_config.json",
+        132
+      ],
+      [
+        "model.safetensors",
+        269060552
+      ],
+      [
+        "tokenizer_config.json",
+        3764
+      ]
+    ]
+  },
+  {
+    "repo": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+    "files": [
+      [
+        "config.json",
+        846
+      ],
+      [
+        "generation_config.json",
+        132
+      ],
+      [
+        "model.safetensors",
+        723674912
+      ],
+      [
+        "tokenizer_config.json",
+        3764
+      ]
+    ]
+  },
+  {
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "files": [
+      [
+        "config.json",
+        659
+      ],
+      [
+        "generation_config.json",
+        242
+      ],
+      [
+        "model.safetensors",
+        988097824
+      ],
+      [
+        "tokenizer_config.json",
+        7305
+      ]
+    ]
+  },
+  {
+    "repo": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "files": [
+      [
+        "config.json",
+        660
+      ],
+      [
+        "generation_config.json",
+        242
+      ],
+      [
+        "model.safetensors",
+        3087467144
+      ],
+      [
+        "tokenizer_config.json",
+        7305
+      ]
+    ]
+  },
+  {
+    "repo": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "revision": "31b70e2e869a7173562077fd711b654946d38674",
+    "files": [
+      [
+        "config.json",
+        908
+      ],
+      [
+        "generation_config.json",
+        132
+      ],
+      [
+        "model.safetensors",
+        3422777952
+      ],
+      [
+        "tokenizer_config.json",
+        3764
+      ]
+    ]
+  },
+  {
+    "repo": "mlx-community/Qwen2.5-3B-Instruct-4bit",
+    "revision": "4f83f8f146fdf28b512a06562b671d7af4fab457",
+    "files": [
+      [
+        "config.json",
+        785
+      ],
+      [
+        "model.safetensors",
+        1736293090
+      ],
+      [
+        "tokenizer_config.json",
+        7308
+      ]
+    ]
+  },
+  {
+    "repo": "StentorLabs/Stentor-30M-Instruct",
+    "revision": "25746d4ee9ce83dc7296f8757f02b5663c112f0f",
+    "files": [
+      [
+        "config.json",
+        717
+      ],
+      [
+        "generation_config.json",
+        215
+      ],
+      [
+        "model.safetensors",
+        121699864
+      ],
+      [
+        "tokenizer_config.json",
+        433
+      ]
+    ]
+  },
+  {
+    "repo": "Raising-an-llm/tinystories-30m-instruct",
+    "revision": "80bcb448bcaed0c41a521086fdcd185d5f11eddf",
+    "files": [
+      [
+        "config.json",
+        665
+      ],
+      [
+        "generation_config.json",
+        121
+      ],
+      [
+        "model.safetensors",
+        104645880
+      ],
+      [
+        "tokenizer_config.json",
+        949
+      ]
+    ]
+  }
+]

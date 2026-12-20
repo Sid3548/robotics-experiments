@@ -1,0 +1,49 @@
+Download sentence-transformers/all-MiniLM-L6-v2/1_Pooling/config.json (190 bytes)
+Download sentence-transformers/all-MiniLM-L6-v2/config.json (612 bytes)
+Download sentence-transformers/all-MiniLM-L6-v2/config_sentence_transformers.json (116 bytes)
+Download sentence-transformers/all-MiniLM-L6-v2/model.safetensors (90868376 bytes)
+Download sentence-transformers/all-MiniLM-L6-v2/modules.json (349 bytes)
+Download sentence-transformers/all-MiniLM-L6-v2/sentence_bert_config.json (53 bytes)
+Download sentence-transformers/all-MiniLM-L6-v2/special_tokens_map.json (112 bytes)
+Download sentence-transformers/all-MiniLM-L6-v2/tokenizer.json (466247 bytes)
+Download sentence-transformers/all-MiniLM-L6-v2/tokenizer_config.json (350 bytes)
+Download sentence-transformers/all-MiniLM-L6-v2/vocab.txt (231508 bytes)
+W1031 00:18:01.796753 36354 .venv/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 6798.33it/s]
+paper_airplane paper_cardboard truth paper_cardboard
+paper_cup paper_cardboard truth paper_cardboard
+dried_yuba fabric_plush truth brittle_shell
+raspberry firm_fruit_veg truth soft_fruit
+hard_taco brittle_shell truth brittle_shell
+mandarin firm_fruit_veg truth firm_fruit_veg
+stuffed_toy plastic_solid truth fabric_plush
+cup_water paper_cardboard truth liquid_filled_container
+bag_noodles granular_bag truth granular_bag
+avocado soft_fruit truth soft_fruit
+spray_bottle liquid_filled_container truth liquid_filled_container
+bag_rice granular_bag truth granular_bag
+sponge foam_sponge truth foam_sponge
+egg_raw firm_fruit_veg truth brittle_shell
+egg_boiled firm_fruit_veg truth brittle_shell
+tofu soft_food truth soft_food
+bread soft_food truth soft_food
+chips_bag granular_bag truth granular_bag
+banana firm_fruit_veg truth soft_fruit
+tomato soft_fruit truth soft_fruit
+stress_ball foam_sponge truth foam_sponge
+pen plastic_solid truth plastic_solid
+knife metal_solid truth plastic_solid
+bottle_empty plastic_thin_hollow truth plastic_thin_hollow
+dumbbell metal_solid truth metal_solid
+brick_real metal_solid truth ceramic
+brick_foam metal_solid truth foam_sponge
+opaque_empty glass truth plastic_thin_hollow
+opaque_full glass truth liquid_filled_container
+ball_hollow metal_hollow truth metal_hollow
+ball_solid metal_hollow truth metal_solid
+pan_handle metal_solid truth metal_solid
+soap liquid_filled_container truth out_of_taxonomy
+wet_glass glass truth glass
+ice_cube firm_fruit_veg truth out_of_taxonomy
+water_1l liquid_filled_container truth liquid_filled_container
+Held-out accuracy 0.5833333333333334

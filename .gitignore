@@ -1,0 +1,62 @@
+# Model checkpoints and model/download caches (all depths).
+models/
+models
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+llm_cache/
+llm_cache
+.cache/
+.cache
+.huggingface/
+.huggingface
+huggingface/
+hf_cache/
+.hf_cache/
+HF_HOME/
+hub/
+.tmp/
+material_training_embeddings.npy
+
+# Python environments and generated files.
+.venv/
+.venv
+venv/
+venv
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Arduino toolchain downloads, binaries, and generated builds.
+build/
+build-*/
+*-build/
+/Squeeze rig (2026-11-14)/.arduino-work/
+/Squeeze rig (2026-11-14)/bin/
+arduino-cli
+arduino-cli.exe
+
+# Extracted third-party 3MF contents; original archive stays local.
+/gripper-cad/src/unz/
+
+# Local credentials and desktop metadata.
+.env
+.env.*
+*.env
+.DS_Store
+
+# Git cannot match by size. Current files >50,000,000 bytes are already
+# covered above. Check every future staged blob against this strict cap;
+# see docs/local-import.md. Never force-add excluded files.
+
+# Third-party design (MakerWorld Exclusive License) - keep out of the repo
+gripper-cad/src/
+*.3mf

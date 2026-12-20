@@ -1,0 +1,44 @@
+Download StentorLabs/Stentor-30M-Instruct/chat_template.jinja (3959 bytes)
+Download StentorLabs/Stentor-30M-Instruct/config.json (717 bytes)
+Download StentorLabs/Stentor-30M-Instruct/generation_config.json (215 bytes)
+Download StentorLabs/Stentor-30M-Instruct/model.safetensors (121699864 bytes)
+Download StentorLabs/Stentor-30M-Instruct/tokenizer.json (3671968 bytes)
+Download StentorLabs/Stentor-30M-Instruct/tokenizer_config.json (433 bytes)
+W1030 23:45:26.427423 25231 .venv/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/191 [00:00<?, ?it/s]Loading weights: 100%|██████████| 191/191 [00:00<00:00, 8955.38it/s]
+Stentor-30M-Instruct paper_airplane: FALLBACK 1.67s
+Stentor-30M-Instruct paper_cup: FALLBACK 1.66s
+Stentor-30M-Instruct dried_yuba: FALLBACK 1.65s
+Stentor-30M-Instruct raspberry: FALLBACK 1.75s
+Stentor-30M-Instruct hard_taco: FALLBACK 2.10s
+Stentor-30M-Instruct mandarin: FALLBACK 1.66s
+Stentor-30M-Instruct stuffed_toy: FALLBACK 1.61s
+Stentor-30M-Instruct cup_water: FALLBACK 1.57s
+Stentor-30M-Instruct bag_noodles: FALLBACK 1.65s
+Stentor-30M-Instruct avocado: FALLBACK 1.63s
+Stentor-30M-Instruct spray_bottle: FALLBACK 1.63s
+Stentor-30M-Instruct bag_rice: FALLBACK 1.61s
+Stentor-30M-Instruct sponge: FALLBACK 1.63s
+Stentor-30M-Instruct egg_raw: FALLBACK 1.62s
+Stentor-30M-Instruct egg_boiled: FALLBACK 1.62s
+Stentor-30M-Instruct tofu: FALLBACK 1.53s
+Stentor-30M-Instruct bread: FALLBACK 1.54s
+Stentor-30M-Instruct chips_bag: FALLBACK 1.59s
+Stentor-30M-Instruct banana: FALLBACK 1.65s
+Stentor-30M-Instruct tomato: FALLBACK 1.66s
+Stentor-30M-Instruct stress_ball: FALLBACK 1.60s
+Stentor-30M-Instruct pen: FALLBACK 1.56s
+Stentor-30M-Instruct knife: FALLBACK 1.59s
+Stentor-30M-Instruct bottle_empty: FALLBACK 1.62s
+Stentor-30M-Instruct dumbbell: FALLBACK 1.60s
+Stentor-30M-Instruct brick_real: FALLBACK 1.68s
+Stentor-30M-Instruct brick_foam: FALLBACK 1.68s
+Stentor-30M-Instruct opaque_empty: FALLBACK 1.65s
+Stentor-30M-Instruct opaque_full: FALLBACK 1.65s
+Stentor-30M-Instruct ball_hollow: FALLBACK 1.59s
+Stentor-30M-Instruct ball_solid: FALLBACK 1.59s
+Stentor-30M-Instruct pan_handle: FALLBACK 1.56s
+Stentor-30M-Instruct soap: FALLBACK 1.59s
+Stentor-30M-Instruct wet_glass: FALLBACK 1.62s
+Stentor-30M-Instruct ice_cube: FALLBACK 1.57s
+Stentor-30M-Instruct water_1l: FALLBACK 1.56s

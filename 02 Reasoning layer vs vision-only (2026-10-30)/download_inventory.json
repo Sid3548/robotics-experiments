@@ -1,0 +1,460 @@
+{
+  "model_file_bytes": 8867460452,
+  "files": [
+    {
+      "repo": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "revision": "31b70e2e869a7173562077fd711b654946d38674",
+      "filename": "config.json",
+      "bytes": 908,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "revision": "31b70e2e869a7173562077fd711b654946d38674",
+      "filename": "generation_config.json",
+      "bytes": 132,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "revision": "31b70e2e869a7173562077fd711b654946d38674",
+      "filename": "merges.txt",
+      "bytes": 466391,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "revision": "31b70e2e869a7173562077fd711b654946d38674",
+      "filename": "model.safetensors",
+      "bytes": 3422777952,
+      "expected_lfs_sha256": "f55217be716b6a997b97b9d8d7eb6fad02e00858f5010ec24f64603c3a98a0e8"
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "revision": "31b70e2e869a7173562077fd711b654946d38674",
+      "filename": "special_tokens_map.json",
+      "bytes": 655,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "revision": "31b70e2e869a7173562077fd711b654946d38674",
+      "filename": "tokenizer.json",
+      "bytes": 2104556,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "revision": "31b70e2e869a7173562077fd711b654946d38674",
+      "filename": "tokenizer_config.json",
+      "bytes": 3764,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "revision": "31b70e2e869a7173562077fd711b654946d38674",
+      "filename": "vocab.json",
+      "bytes": 800662,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "AhiskaAI/AhiskaAI-10M-Experimental-v0.1-Instruct",
+      "revision": "a1a95f8af3af7498e7eabb636d1e483f33a7ba52",
+      "filename": "config.json",
+      "bytes": 748,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "AhiskaAI/AhiskaAI-10M-Experimental-v0.1-Instruct",
+      "revision": "a1a95f8af3af7498e7eabb636d1e483f33a7ba52",
+      "filename": "generation_config.json",
+      "bytes": 226,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "AhiskaAI/AhiskaAI-10M-Experimental-v0.1-Instruct",
+      "revision": "a1a95f8af3af7498e7eabb636d1e483f33a7ba52",
+      "filename": "model.safetensors",
+      "bytes": 20551112,
+      "expected_lfs_sha256": "2e8ce0bb05715864fc07b11b332ae13b5b64edd7eae41e4b95d03ffaf2041e46"
+    },
+    {
+      "repo": "AhiskaAI/AhiskaAI-10M-Experimental-v0.1-Instruct",
+      "revision": "a1a95f8af3af7498e7eabb636d1e483f33a7ba52",
+      "filename": "tokenizer.json",
+      "bytes": 577029,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "AhiskaAI/AhiskaAI-10M-Experimental-v0.1-Instruct",
+      "revision": "a1a95f8af3af7498e7eabb636d1e483f33a7ba52",
+      "filename": "tokenizer_config.json",
+      "bytes": 291,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "filename": "1_Pooling/config.json",
+      "bytes": 190,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "filename": "config.json",
+      "bytes": 612,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "filename": "config_sentence_transformers.json",
+      "bytes": 116,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "filename": "model.safetensors",
+      "bytes": 90868376,
+      "expected_lfs_sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db"
+    },
+    {
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "filename": "modules.json",
+      "bytes": 349,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "filename": "sentence_bert_config.json",
+      "bytes": 53,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "filename": "special_tokens_map.json",
+      "bytes": 112,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "filename": "tokenizer.json",
+      "bytes": 466247,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "filename": "tokenizer_config.json",
+      "bytes": 350,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "filename": "vocab.txt",
+      "bytes": 231508,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "filename": "config.json",
+      "bytes": 659,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "filename": "generation_config.json",
+      "bytes": 242,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "filename": "merges.txt",
+      "bytes": 1671839,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "filename": "model.safetensors",
+      "bytes": 988097824,
+      "expected_lfs_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+    },
+    {
+      "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "filename": "tokenizer.json",
+      "bytes": 7031645,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "filename": "tokenizer_config.json",
+      "bytes": 7305,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "filename": "vocab.json",
+      "bytes": 2776833,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "StentorLabs/Stentor-30M-Instruct",
+      "revision": "25746d4ee9ce83dc7296f8757f02b5663c112f0f",
+      "filename": "chat_template.jinja",
+      "bytes": 3959,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "StentorLabs/Stentor-30M-Instruct",
+      "revision": "25746d4ee9ce83dc7296f8757f02b5663c112f0f",
+      "filename": "config.json",
+      "bytes": 717,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "StentorLabs/Stentor-30M-Instruct",
+      "revision": "25746d4ee9ce83dc7296f8757f02b5663c112f0f",
+      "filename": "generation_config.json",
+      "bytes": 215,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "StentorLabs/Stentor-30M-Instruct",
+      "revision": "25746d4ee9ce83dc7296f8757f02b5663c112f0f",
+      "filename": "model.safetensors",
+      "bytes": 121699864,
+      "expected_lfs_sha256": "7cd2171cbc7fc7882408d0658847d3c4093b3a7e73e184214b2881d06165d893"
+    },
+    {
+      "repo": "StentorLabs/Stentor-30M-Instruct",
+      "revision": "25746d4ee9ce83dc7296f8757f02b5663c112f0f",
+      "filename": "tokenizer.json",
+      "bytes": 3671968,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "StentorLabs/Stentor-30M-Instruct",
+      "revision": "25746d4ee9ce83dc7296f8757f02b5663c112f0f",
+      "filename": "tokenizer_config.json",
+      "bytes": 433,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "filename": "config.json",
+      "bytes": 861,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "filename": "generation_config.json",
+      "bytes": 132,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "filename": "merges.txt",
+      "bytes": 466391,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "filename": "model.safetensors",
+      "bytes": 269060552,
+      "expected_lfs_sha256": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c"
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "filename": "special_tokens_map.json",
+      "bytes": 655,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "filename": "tokenizer.json",
+      "bytes": 2104556,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "filename": "tokenizer_config.json",
+      "bytes": 3764,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "filename": "vocab.json",
+      "bytes": 800662,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+      "filename": "config.json",
+      "bytes": 846,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+      "filename": "generation_config.json",
+      "bytes": 132,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+      "filename": "merges.txt",
+      "bytes": 466391,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+      "filename": "model.safetensors",
+      "bytes": 723674912,
+      "expected_lfs_sha256": "e6bffe7435d7ddc10fd3b9a9efd429dafbacb1cb17015fb5562664e7532bf86e"
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+      "filename": "special_tokens_map.json",
+      "bytes": 655,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+      "filename": "tokenizer.json",
+      "bytes": 2104556,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+      "filename": "tokenizer_config.json",
+      "bytes": 3764,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+      "filename": "vocab.json",
+      "bytes": 800662,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "Raising-an-llm/tinystories-30m-instruct",
+      "revision": "80bcb448bcaed0c41a521086fdcd185d5f11eddf",
+      "filename": "config.json",
+      "bytes": 665,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "Raising-an-llm/tinystories-30m-instruct",
+      "revision": "80bcb448bcaed0c41a521086fdcd185d5f11eddf",
+      "filename": "generation_config.json",
+      "bytes": 121,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "Raising-an-llm/tinystories-30m-instruct",
+      "revision": "80bcb448bcaed0c41a521086fdcd185d5f11eddf",
+      "filename": "model.safetensors",
+      "bytes": 104645880,
+      "expected_lfs_sha256": "874469d9e2518cfe56127fa74a7dacc747e340505b1cec8c9346de937182f68c"
+    },
+    {
+      "repo": "Raising-an-llm/tinystories-30m-instruct",
+      "revision": "80bcb448bcaed0c41a521086fdcd185d5f11eddf",
+      "filename": "special_tokens_map.json",
+      "bytes": 417,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "Raising-an-llm/tinystories-30m-instruct",
+      "revision": "80bcb448bcaed0c41a521086fdcd185d5f11eddf",
+      "filename": "tokenizer.json",
+      "bytes": 551419,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "Raising-an-llm/tinystories-30m-instruct",
+      "revision": "80bcb448bcaed0c41a521086fdcd185d5f11eddf",
+      "filename": "tokenizer_config.json",
+      "bytes": 949,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "filename": "config.json",
+      "bytes": 660,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "filename": "generation_config.json",
+      "bytes": 242,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "filename": "merges.txt",
+      "bytes": 1671839,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "filename": "model.safetensors",
+      "bytes": 3087467144,
+      "expected_lfs_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+    },
+    {
+      "repo": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "filename": "tokenizer.json",
+      "bytes": 7031645,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "filename": "tokenizer_config.json",
+      "bytes": 7305,
+      "expected_lfs_sha256": null
+    },
+    {
+      "repo": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "filename": "vocab.json",
+      "bytes": 2776833,
+      "expected_lfs_sha256": null
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/run_all.py", line 59, in main
+    run_sol(spec,obs,out)
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/cloud_layer.py", line 64, in run_sol
+    raise RuntimeError('Clean GPT-6.1-Sol CLI unavailable: '+call['stderr'].strip())
+RuntimeError: Clean GPT-6.1-Sol CLI unavailable: WARNING: proceeding, even though we could not create PATH aliases: Operation not permitted (os error 1)
+Reading additional input from stdin...
+Error: failed to initialize in-process app-server client: Operation not permitted (os error 1)

@@ -1,0 +1,66 @@
+[
+  {
+    "arm": "AhiskaAI-10M-Instruct",
+    "min_prompt_tokens": 330,
+    "max_prompt_tokens": 342,
+    "max_new_tokens": 160,
+    "trained_context": 512,
+    "budget_within_context": true
+  },
+  {
+    "arm": "Stentor-30M-Instruct",
+    "min_prompt_tokens": 204,
+    "max_prompt_tokens": 211,
+    "max_new_tokens": 160,
+    "trained_context": 512,
+    "budget_within_context": true
+  },
+  {
+    "arm": "TinyStories-26M-Instruct",
+    "min_prompt_tokens": 254,
+    "max_prompt_tokens": 260,
+    "max_new_tokens": 160,
+    "trained_context": 1024,
+    "budget_within_context": true
+  },
+  {
+    "arm": "SmolLM2-135M-Instruct",
+    "min_prompt_tokens": 217,
+    "max_prompt_tokens": 225,
+    "max_new_tokens": 160,
+    "trained_context": 8192,
+    "budget_within_context": true
+  },
+  {
+    "arm": "SmolLM2-360M-Instruct",
+    "min_prompt_tokens": 217,
+    "max_prompt_tokens": 225,
+    "max_new_tokens": 160,
+    "trained_context": 8192,
+    "budget_within_context": true
+  },
+  {
+    "arm": "Qwen2.5-0.5B-Instruct",
+    "min_prompt_tokens": 204,
+    "max_prompt_tokens": 211,
+    "max_new_tokens": 160,
+    "trained_context": 32768,
+    "budget_within_context": true
+  },
+  {
+    "arm": "Qwen2.5-1.5B-Instruct",
+    "min_prompt_tokens": 204,
+    "max_prompt_tokens": 211,
+    "max_new_tokens": 160,
+    "trained_context": 32768,
+    "budget_within_context": true
+  },
+  {
+    "arm": "SmolLM2-1.7B-Instruct",
+    "min_prompt_tokens": 217,
+    "max_prompt_tokens": 225,
+    "max_new_tokens": 160,
+    "trained_context": 8192,
+    "budget_within_context": true
+  }
+]

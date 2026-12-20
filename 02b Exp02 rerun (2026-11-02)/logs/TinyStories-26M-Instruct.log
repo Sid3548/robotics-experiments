@@ -1,0 +1,44 @@
+Download Raising-an-llm/tinystories-30m-instruct/config.json (665 bytes)
+Download Raising-an-llm/tinystories-30m-instruct/generation_config.json (121 bytes)
+Download Raising-an-llm/tinystories-30m-instruct/model.safetensors (104645880 bytes)
+Download Raising-an-llm/tinystories-30m-instruct/special_tokens_map.json (417 bytes)
+Download Raising-an-llm/tinystories-30m-instruct/tokenizer.json (551419 bytes)
+Download Raising-an-llm/tinystories-30m-instruct/tokenizer_config.json (949 bytes)
+W1030 23:46:36.745096 25578 .venv/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/110 [00:00<?, ?it/s]Loading weights: 100%|██████████| 110/110 [00:00<00:00, 9416.17it/s]
+TinyStories-26M-Instruct paper_airplane: FALLBACK 1.33s
+TinyStories-26M-Instruct paper_cup: FALLBACK 1.32s
+TinyStories-26M-Instruct dried_yuba: FALLBACK 1.33s
+TinyStories-26M-Instruct raspberry: FALLBACK 1.39s
+TinyStories-26M-Instruct hard_taco: FALLBACK 1.36s
+TinyStories-26M-Instruct mandarin: FALLBACK 1.33s
+TinyStories-26M-Instruct stuffed_toy: FALLBACK 1.32s
+TinyStories-26M-Instruct cup_water: FALLBACK 1.32s
+TinyStories-26M-Instruct bag_noodles: FALLBACK 1.32s
+TinyStories-26M-Instruct avocado: FALLBACK 1.34s
+TinyStories-26M-Instruct spray_bottle: FALLBACK 1.32s
+TinyStories-26M-Instruct bag_rice: FALLBACK 1.32s
+TinyStories-26M-Instruct sponge: FALLBACK 1.33s
+TinyStories-26M-Instruct egg_raw: FALLBACK 1.33s
+TinyStories-26M-Instruct egg_boiled: FALLBACK 1.33s
+TinyStories-26M-Instruct tofu: FALLBACK 1.33s
+TinyStories-26M-Instruct bread: FALLBACK 1.31s
+TinyStories-26M-Instruct chips_bag: FALLBACK 1.33s
+TinyStories-26M-Instruct banana: FALLBACK 1.35s
+TinyStories-26M-Instruct tomato: FALLBACK 1.33s
+TinyStories-26M-Instruct stress_ball: FALLBACK 1.33s
+TinyStories-26M-Instruct pen: FALLBACK 1.33s
+TinyStories-26M-Instruct knife: FALLBACK 1.33s
+TinyStories-26M-Instruct bottle_empty: FALLBACK 1.33s
+TinyStories-26M-Instruct dumbbell: FALLBACK 1.32s
+TinyStories-26M-Instruct brick_real: FALLBACK 1.32s
+TinyStories-26M-Instruct brick_foam: FALLBACK 1.32s
+TinyStories-26M-Instruct opaque_empty: FALLBACK 1.34s
+TinyStories-26M-Instruct opaque_full: FALLBACK 1.34s
+TinyStories-26M-Instruct ball_hollow: FALLBACK 1.32s
+TinyStories-26M-Instruct ball_solid: FALLBACK 1.32s
+TinyStories-26M-Instruct pan_handle: FALLBACK 1.37s
+TinyStories-26M-Instruct soap: FALLBACK 1.35s
+TinyStories-26M-Instruct wet_glass: FALLBACK 1.33s
+TinyStories-26M-Instruct ice_cube: FALLBACK 1.33s
+TinyStories-26M-Instruct water_1l: FALLBACK 1.33s

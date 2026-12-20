@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "device": "cpu",
+  "dtype": "float32",
+  "parameter_count": 494032768,
+  "load_s": 2.7017875840028864,
+  "peak_process_rss_bytes": 2226765824
+}

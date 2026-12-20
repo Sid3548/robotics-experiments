@@ -1,0 +1,46 @@
+Download HuggingFaceTB/SmolLM2-135M-Instruct/config.json (861 bytes)
+Download HuggingFaceTB/SmolLM2-135M-Instruct/generation_config.json (132 bytes)
+Download HuggingFaceTB/SmolLM2-135M-Instruct/merges.txt (466391 bytes)
+Download HuggingFaceTB/SmolLM2-135M-Instruct/model.safetensors (269060552 bytes)
+Download HuggingFaceTB/SmolLM2-135M-Instruct/special_tokens_map.json (655 bytes)
+Download HuggingFaceTB/SmolLM2-135M-Instruct/tokenizer.json (2104556 bytes)
+Download HuggingFaceTB/SmolLM2-135M-Instruct/tokenizer_config.json (3764 bytes)
+Download HuggingFaceTB/SmolLM2-135M-Instruct/vocab.json (800662 bytes)
+W1030 23:47:47.425018 25845 .venv/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights:  82%|████████▏ | 224/272 [00:00<00:00, 2192.56it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 2039.79it/s]
+SmolLM2-135M-Instruct paper_airplane: FALLBACK 4.92s
+SmolLM2-135M-Instruct paper_cup: FALLBACK 4.88s
+SmolLM2-135M-Instruct dried_yuba: FALLBACK 4.97s
+SmolLM2-135M-Instruct raspberry: FALLBACK 4.91s
+SmolLM2-135M-Instruct hard_taco: FALLBACK 4.86s
+SmolLM2-135M-Instruct mandarin: FALLBACK 4.87s
+SmolLM2-135M-Instruct stuffed_toy: FALLBACK 4.86s
+SmolLM2-135M-Instruct cup_water: JSON OK 4.03s
+SmolLM2-135M-Instruct bag_noodles: JSON OK 2.92s
+SmolLM2-135M-Instruct avocado: FALLBACK 4.84s
+SmolLM2-135M-Instruct spray_bottle: FALLBACK 4.88s
+SmolLM2-135M-Instruct bag_rice: FALLBACK 4.92s
+SmolLM2-135M-Instruct sponge: FALLBACK 4.89s
+SmolLM2-135M-Instruct egg_raw: FALLBACK 4.92s
+SmolLM2-135M-Instruct egg_boiled: FALLBACK 4.92s
+SmolLM2-135M-Instruct tofu: FALLBACK 4.99s
+SmolLM2-135M-Instruct bread: FALLBACK 4.94s
+SmolLM2-135M-Instruct chips_bag: JSON OK 2.72s
+SmolLM2-135M-Instruct banana: FALLBACK 4.88s
+SmolLM2-135M-Instruct tomato: JSON OK 4.90s
+SmolLM2-135M-Instruct stress_ball: FALLBACK 4.88s
+SmolLM2-135M-Instruct pen: FALLBACK 5.06s
+SmolLM2-135M-Instruct knife: FALLBACK 4.88s
+SmolLM2-135M-Instruct bottle_empty: FALLBACK 4.87s
+SmolLM2-135M-Instruct dumbbell: FALLBACK 4.84s
+SmolLM2-135M-Instruct brick_real: FALLBACK 4.88s
+SmolLM2-135M-Instruct brick_foam: FALLBACK 4.88s
+SmolLM2-135M-Instruct opaque_empty: FALLBACK 4.86s
+SmolLM2-135M-Instruct opaque_full: FALLBACK 4.86s
+SmolLM2-135M-Instruct ball_hollow: FALLBACK 4.94s
+SmolLM2-135M-Instruct ball_solid: FALLBACK 4.94s
+SmolLM2-135M-Instruct pan_handle: FALLBACK 4.92s
+SmolLM2-135M-Instruct soap: FALLBACK 4.87s
+SmolLM2-135M-Instruct wet_glass: FALLBACK 4.90s
+SmolLM2-135M-Instruct ice_cube: FALLBACK 4.97s
+SmolLM2-135M-Instruct water_1l: FALLBACK 4.89s

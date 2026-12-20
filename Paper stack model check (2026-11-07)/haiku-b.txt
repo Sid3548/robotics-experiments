@@ -1,0 +1,28 @@
+Paper is thin, flexible, and lies flat, so a parallel gripper can't get a grip on it as it sits. The fingers can't close under a sheet, and there's no edge to pinch. The approach is to **create a graspable feature** first, then pinch that feature.
+
+## Main strategy: make an edge, then pinch it
+
+1. **Perceive.** Use a camera (or depth sensor) to find the top sheet's position, orientation, and nearest edge. Calibrate the table height and the stack's footprint.
+
+2. **Push to create an overhang.** Close the fingers into a rigid blade, place the closed fingertips against the edge of the top sheet, and slide the sheet a few centimeters toward the table's edge or off the stack. A sheet that hangs over the stack's edge has a lip the fingers can reach.
+
+3. **Position the fingers around the lip.** Open the gripper wider than the sheet's lip thickness, lower the fingertips to just above the table, and straddle the overhang so one finger sits above and one below (or both on either side of the lip, if you use a wedge-shaped finger).
+
+4. **Pinch gently.** Close slowly with a limited grip force, using soft or high-friction fingertip pads. Paper will crumple if squeezed hard, and a slow close lets the sheet settle between the pads.
+
+5. **Lift and place.** Lift slowly to avoid pulling the sheets underneath, then move to the target.
+
+## Refinements
+
+- **Separate the top sheet by wedging.** If the sheets stick together, slide the closed fingertips between the top sheet and the one below before pinching. Closed fingers act as a blade that peels the sheet up.
+- **Use a corner peel.** Lift one corner of the top sheet with a closed finger, then slide the other finger under the raised corner.
+- **Add fingertip hardware.** Thin, flexible fingertip pads, a blade-like finger extension, or a passive compliant pad make the grasp more reliable. A vacuum or electroadhesive attachment would work even better, but the problem assumes you have only the parallel gripper.
+- **Pick the whole stack instead.** If you only need to move the stack, squeeze it on its sides with compliant pads at a force high enough to create friction across the stack. This is a block grasp, not a single-sheet pick.
+
+## Control and sensing
+
+- **Force feedback.** Stop closing when the fingers feel contact, so the fingers don't hit the table or crush the paper.
+- **Visual check after each pick.** Confirm the sheet left the stack and that the next top sheet is in the expected position.
+- **Retry logic.** If the sheet slips or two sheets come up, reposition and try again. Also handle the case where the top sheet folds or curls.
+
+Which to try first depends on the paper and the gripper. For limp copy paper, the overhang-and-pinch method is the most reliable starting point. Stiff cardstock may need less pushing and more wedging.

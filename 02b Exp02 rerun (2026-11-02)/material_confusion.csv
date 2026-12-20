@@ -1,0 +1,17 @@
+true_class,brittle_shell,ceramic,fabric_plush,firm_fruit_veg,foam_sponge,glass,granular_bag,liquid_filled_container,metal_hollow,metal_solid,out_of_taxonomy,paper_cardboard,plastic_solid,plastic_thin_hollow,soft_food,soft_fruit
+brittle_shell,1,0,1,2,0,0,0,0,0,0,0,0,0,0,0,0
+ceramic,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+fabric_plush,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+firm_fruit_veg,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+foam_sponge,0,0,0,0,2,0,0,0,0,1,0,0,0,0,0,0
+glass,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+granular_bag,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0
+liquid_filled_container,0,0,0,0,0,1,0,2,0,0,0,1,0,0,0,0
+metal_hollow,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+metal_solid,0,0,0,0,0,0,0,0,1,2,0,0,0,0,0,0
+out_of_taxonomy,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0
+paper_cardboard,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0
+plastic_solid,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+plastic_thin_hollow,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0
+soft_food,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0
+soft_fruit,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,2

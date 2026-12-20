@@ -1,0 +1,39 @@
+W1030 23:58:41.243991 29635 .venv/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/74 [00:00<?, ?it/s]Loading weights: 100%|██████████| 74/74 [00:00<00:00, 2753.68it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+AhiskaAI-10M-Instruct paper_airplane: FALLBACK 0.68s
+AhiskaAI-10M-Instruct paper_cup: FALLBACK 0.74s
+AhiskaAI-10M-Instruct dried_yuba: FALLBACK 0.78s
+AhiskaAI-10M-Instruct raspberry: FALLBACK 0.68s
+AhiskaAI-10M-Instruct hard_taco: FALLBACK 0.72s
+AhiskaAI-10M-Instruct mandarin: FALLBACK 0.67s
+AhiskaAI-10M-Instruct stuffed_toy: FALLBACK 0.68s
+AhiskaAI-10M-Instruct cup_water: FALLBACK 0.74s
+AhiskaAI-10M-Instruct bag_noodles: FALLBACK 0.68s
+AhiskaAI-10M-Instruct avocado: FALLBACK 0.68s
+AhiskaAI-10M-Instruct spray_bottle: FALLBACK 0.77s
+AhiskaAI-10M-Instruct bag_rice: FALLBACK 0.72s
+AhiskaAI-10M-Instruct sponge: FALLBACK 0.71s
+AhiskaAI-10M-Instruct egg_raw: FALLBACK 0.79s
+AhiskaAI-10M-Instruct egg_boiled: FALLBACK 0.79s
+AhiskaAI-10M-Instruct tofu: FALLBACK 0.69s
+AhiskaAI-10M-Instruct bread: FALLBACK 1.36s
+AhiskaAI-10M-Instruct chips_bag: FALLBACK 1.29s
+AhiskaAI-10M-Instruct banana: FALLBACK 0.82s
+AhiskaAI-10M-Instruct tomato: FALLBACK 0.72s
+AhiskaAI-10M-Instruct stress_ball: FALLBACK 0.95s
+AhiskaAI-10M-Instruct pen: FALLBACK 0.72s
+AhiskaAI-10M-Instruct knife: FALLBACK 0.70s
+AhiskaAI-10M-Instruct bottle_empty: FALLBACK 0.86s
+AhiskaAI-10M-Instruct dumbbell: FALLBACK 0.68s
+AhiskaAI-10M-Instruct brick_real: FALLBACK 0.73s
+AhiskaAI-10M-Instruct brick_foam: FALLBACK 0.73s
+AhiskaAI-10M-Instruct opaque_empty: FALLBACK 0.72s
+AhiskaAI-10M-Instruct opaque_full: FALLBACK 0.72s
+AhiskaAI-10M-Instruct ball_hollow: FALLBACK 0.69s
+AhiskaAI-10M-Instruct ball_solid: FALLBACK 0.69s
+AhiskaAI-10M-Instruct pan_handle: FALLBACK 0.83s
+AhiskaAI-10M-Instruct soap: FALLBACK 0.69s
+AhiskaAI-10M-Instruct wet_glass: FALLBACK 0.74s
+AhiskaAI-10M-Instruct ice_cube: FALLBACK 0.83s
+AhiskaAI-10M-Instruct water_1l: FALLBACK 0.68s

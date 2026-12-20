@@ -1,0 +1,34 @@
+{
+  "python": "3.10.1 (v3.10.1:2cd268a3a9, Dec  6 2021, 14:28:59) [Clang 13.0.0 (clang-1300.0.29.3)]",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "packages": {
+    "mujoco": "3.17.0",
+    "numpy": "2.2.6",
+    "torch": "2.14.1",
+    "transformers": "5.20.2",
+    "mlx": "0.32.4",
+    "mlx-lm": "0.31.3"
+  },
+  "mps_available_at_simulation": true,
+  "result_rows": 5040,
+  "physics_trials_this_run": 5040,
+  "reused_trials": 0,
+  "arms": [
+    "vision-only-fixed",
+    "vision-only-size",
+    "AhiskaAI-10M-Instruct",
+    "Stentor-30M-Instruct",
+    "TinyStories-26M-Instruct",
+    "SmolLM2-135M-Instruct",
+    "SmolLM2-360M-Instruct",
+    "Qwen2.5-0.5B-Instruct",
+    "Qwen2.5-1.5B-Instruct",
+    "SmolLM2-1.7B-Instruct",
+    "Qwen2.5-3B-Instruct-4bit",
+    "material-MiniLM-22M",
+    "GPT-6.1-Sol-multipliers",
+    "oracle"
+  ],
+  "run_finished": "2026-11-02T21:55:15+0530"
+}

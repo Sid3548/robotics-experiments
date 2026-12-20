@@ -1,0 +1,20 @@
+{
+  "training_examples": 384,
+  "test_examples": 36,
+  "classes": 16,
+  "accuracy": 0.5833333333333334,
+  "known_class_accuracy": 0.6176470588235294,
+  "known_class_count": 34,
+  "uncovered": [
+    "soap",
+    "ice_cube"
+  ],
+  "fit_embedding_plus_classifier_s": 2.6522707499971148,
+  "logistic_parameters": 6160,
+  "embedding_parameters": 22713216,
+  "training_accuracy": 0.953125,
+  "classification_labels": "author model-labelled; only supervised training names disjoint, not pretraining corpus",
+  "table_source": "fixed estimated priors, ordinal percentile labels; no grip-result optimization",
+  "training_sha256": "75b30b95b8b09951eb56913f6cfea5bdadc0e71712999d7335badf76d6449b8a",
+  "class_table_sha256": "fc6478b4f2b9f98f260f5ad316b074c1515f55741f1de8dcb0366e8e1b24926e"
+}

@@ -1,0 +1,7 @@
+1. Move the open gripper away from the stack and down toward a nearby table edge.
+2. Approach the stack horizontally, with the fingers spanning its full thickness.
+3. Gently push the whole stack toward the edge until a small portion overhangs, keeping the sheets aligned.
+4. Position one finger beneath the overhang and the other above the stack.
+5. Close gently on all sheets, using only enough force to prevent slipping or creasing.
+6. Lift the stack just clear of the table and move slowly to the opposite side, keeping it level.
+7. Lower it until the table supports the stack, open the gripper, and withdraw carefully.

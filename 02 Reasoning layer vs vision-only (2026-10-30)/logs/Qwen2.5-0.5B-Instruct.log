@@ -1,0 +1,38 @@
+W1030 23:54:56.841425 28200 .venv/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:01<09:02,  1.88s/it]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 153.17it/s]
+Qwen2.5-0.5B-Instruct paper_airplane: JSON OK 5.81s
+Qwen2.5-0.5B-Instruct paper_cup: JSON OK 4.99s
+Qwen2.5-0.5B-Instruct dried_yuba: JSON OK 4.68s
+Qwen2.5-0.5B-Instruct raspberry: JSON OK 4.75s
+Qwen2.5-0.5B-Instruct hard_taco: JSON OK 4.86s
+Qwen2.5-0.5B-Instruct mandarin: JSON OK 3.97s
+Qwen2.5-0.5B-Instruct stuffed_toy: JSON OK 4.44s
+Qwen2.5-0.5B-Instruct cup_water: JSON OK 3.94s
+Qwen2.5-0.5B-Instruct bag_noodles: JSON OK 4.41s
+Qwen2.5-0.5B-Instruct avocado: JSON OK 4.54s
+Qwen2.5-0.5B-Instruct spray_bottle: JSON OK 4.38s
+Qwen2.5-0.5B-Instruct bag_rice: JSON OK 4.52s
+Qwen2.5-0.5B-Instruct sponge: JSON OK 5.22s
+Qwen2.5-0.5B-Instruct egg_raw: JSON OK 4.50s
+Qwen2.5-0.5B-Instruct egg_boiled: JSON OK 4.50s
+Qwen2.5-0.5B-Instruct tofu: JSON OK 4.74s
+Qwen2.5-0.5B-Instruct bread: JSON OK 5.79s
+Qwen2.5-0.5B-Instruct chips_bag: JSON OK 4.44s
+Qwen2.5-0.5B-Instruct banana: JSON OK 4.55s
+Qwen2.5-0.5B-Instruct tomato: JSON OK 4.13s
+Qwen2.5-0.5B-Instruct stress_ball: JSON OK 5.41s
+Qwen2.5-0.5B-Instruct pen: JSON OK 5.05s
+Qwen2.5-0.5B-Instruct knife: JSON OK 5.34s
+Qwen2.5-0.5B-Instruct bottle_empty: JSON OK 4.91s
+Qwen2.5-0.5B-Instruct dumbbell: JSON OK 4.94s
+Qwen2.5-0.5B-Instruct brick_real: JSON OK 4.88s
+Qwen2.5-0.5B-Instruct brick_foam: JSON OK 4.88s
+Qwen2.5-0.5B-Instruct opaque_empty: JSON OK 4.56s
+Qwen2.5-0.5B-Instruct opaque_full: JSON OK 4.56s
+Qwen2.5-0.5B-Instruct ball_hollow: JSON OK 4.24s
+Qwen2.5-0.5B-Instruct ball_solid: JSON OK 4.24s
+Qwen2.5-0.5B-Instruct pan_handle: JSON OK 5.28s
+Qwen2.5-0.5B-Instruct soap: JSON OK 4.82s
+Qwen2.5-0.5B-Instruct wet_glass: JSON OK 5.58s
+Qwen2.5-0.5B-Instruct ice_cube: JSON OK 4.48s
+Qwen2.5-0.5B-Instruct water_1l: JSON OK 5.27s

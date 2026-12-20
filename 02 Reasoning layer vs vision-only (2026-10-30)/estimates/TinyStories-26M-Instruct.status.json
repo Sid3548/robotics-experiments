@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "repo": "Raising-an-llm/tinystories-30m-instruct",
+  "revision": "80bcb448bcaed0c41a521086fdcd185d5f11eddf",
+  "device": "cpu",
+  "dtype": "float32",
+  "parameter_count": 26158464,
+  "load_s": 0.4314013330003945
+}

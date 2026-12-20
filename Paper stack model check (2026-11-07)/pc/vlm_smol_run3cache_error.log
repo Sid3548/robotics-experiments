@@ -1,0 +1,14 @@
+['/home/sid/run3_work/cache/huggingface/hub/models--HuggingFaceTB--SmolVLM2-500M-Video-Instruct/snapshots/7b375e1b73b11138ff12fe22c8f2822d8fe03467']
+Traceback (most recent call last):
+  File "/mnt/c/Users/user/papertest/vlm.py", line 15, in <module>
+    model=AutoModelForImageTextToText.from_pretrained(path,dtype=torch.bfloat16).to("cuda").eval()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sid/run2_work/phase6/venv/lib/python3.12/site-packages/transformers/models/auto/auto_factory.py", line 387, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sid/run2_work/phase6/venv/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4057, in from_pretrained
+    checkpoint_files, sharded_metadata = _get_resolved_checkpoint_files(
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sid/run2_work/phase6/venv/lib/python3.12/site-packages/transformers/modeling_utils.py", line 571, in _get_resolved_checkpoint_files
+    raise OSError(
+OSError: Error no file named model.safetensors, or pytorch_model.bin, found in directory /home/sid/run3_work/cache/huggingface/hub/models--HuggingFaceTB--SmolVLM2-500M-Video-Instruct/snapshots/7b375e1b73b11138ff12fe22c8f2822d8fe03467.

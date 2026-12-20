@@ -1,0 +1,37 @@
+object_id,input_name,true_class,predicted_class,correct,trick_pair
+paper_airplane,paper airplane,paper_cardboard,paper_cardboard,1,
+paper_cup,empty paper cup,paper_cardboard,paper_cardboard,1,
+dried_yuba,dried tofu skin,brittle_shell,fabric_plush,0,
+raspberry,raspberry,soft_fruit,firm_fruit_veg,0,
+hard_taco,hard-shell tortilla,brittle_shell,brittle_shell,1,
+mandarin,mandarin orange,firm_fruit_veg,firm_fruit_veg,1,
+stuffed_toy,tail of a stuffed animal,fabric_plush,plastic_solid,0,
+cup_water,paper cup filled with water,liquid_filled_container,paper_cardboard,0,
+bag_noodles,bag containing dried noodles,granular_bag,granular_bag,1,
+avocado,avocado,soft_fruit,soft_fruit,1,
+spray_bottle,spray bottle filled with water,liquid_filled_container,liquid_filled_container,1,
+bag_rice,bag of rice,granular_bag,granular_bag,1,
+sponge,dry kitchen sponge,foam_sponge,foam_sponge,1,
+egg_raw,egg,brittle_shell,firm_fruit_veg,0,egg
+egg_boiled,egg,brittle_shell,firm_fruit_veg,0,egg
+tofu,soft tofu block,soft_food,soft_food,1,
+bread,slice of bread,soft_food,soft_food,1,
+chips_bag,bag of potato chips,granular_bag,granular_bag,1,
+banana,banana,soft_fruit,firm_fruit_veg,0,
+tomato,ripe tomato,soft_fruit,soft_fruit,1,
+stress_ball,foam stress ball,foam_sponge,foam_sponge,1,
+pen,plastic pen,plastic_solid,plastic_solid,1,
+knife,kitchen knife handle,plastic_solid,metal_solid,0,
+bottle_empty,empty transparent plastic bottle,plastic_thin_hollow,plastic_thin_hollow,1,
+dumbbell,2 kg dumbbell,metal_solid,metal_solid,1,
+brick_real,brick,ceramic,metal_solid,0,brick
+brick_foam,brick,foam_sponge,metal_solid,0,brick
+opaque_empty,opaque water bottle,plastic_thin_hollow,glass,0,bottle
+opaque_full,opaque water bottle,liquid_filled_container,glass,0,bottle
+ball_hollow,metal ball,metal_hollow,metal_hollow,1,ball
+ball_solid,metal ball,metal_solid,metal_hollow,0,ball
+pan_handle,cast-iron pan handle,metal_solid,metal_solid,1,
+soap,wet soap bar,out_of_taxonomy,liquid_filled_container,0,
+wet_glass,wet drinking glass,glass,glass,1,
+ice_cube,ice cube,out_of_taxonomy,firm_fruit_veg,0,
+water_1l,full 1 litre water bottle,liquid_filled_container,liquid_filled_container,1,

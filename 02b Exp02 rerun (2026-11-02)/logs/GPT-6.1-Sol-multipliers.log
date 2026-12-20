@@ -1,0 +1,80 @@
+Traceback (most recent call last):
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/run_all.py", line 59, in main
+    run_sol(spec,obs,out)
+  File "/Users/jsidharth/Desktop/Robotics Experiments/02 Reasoning layer vs vision-only (2026-10-30)/cloud_layer.py", line 64, in run_sol
+    raise RuntimeError('Clean GPT-6.1-Sol CLI unavailable: '+call['stderr'].strip())
+RuntimeError: Clean GPT-6.1-Sol CLI unavailable: WARNING: proceeding, even though we could not create PATH aliases: Operation not permitted (os error 1)
+Reading additional input from stdin...
+Error: failed to initialize in-process app-server client: Operation not permitted (os error 1)
+paper_airplane multipliers OK
+paper_cup multipliers OK
+dried_yuba multipliers OK
+raspberry multipliers OK
+hard_taco multipliers OK
+mandarin multipliers OK
+stuffed_toy multipliers OK
+cup_water multipliers OK
+bag_noodles multipliers OK
+avocado multipliers OK
+spray_bottle multipliers OK
+bag_rice multipliers OK
+sponge multipliers OK
+egg_raw multipliers OK
+egg_boiled multipliers OK
+tofu multipliers OK
+bread multipliers OK
+chips_bag multipliers OK
+banana multipliers OK
+tomato multipliers OK
+stress_ball multipliers OK
+pen multipliers OK
+knife multipliers OK
+bottle_empty multipliers OK
+dumbbell multipliers OK
+brick_real multipliers OK
+brick_foam multipliers OK
+opaque_empty multipliers OK
+opaque_full multipliers OK
+ball_hollow multipliers OK
+ball_solid multipliers OK
+pan_handle multipliers OK
+soap multipliers OK
+wet_glass multipliers OK
+ice_cube multipliers OK
+water_1l multipliers OK
+paper_airplane multipliers OK
+paper_cup multipliers OK
+dried_yuba multipliers OK
+raspberry multipliers OK
+hard_taco multipliers OK
+mandarin multipliers OK
+stuffed_toy multipliers OK
+cup_water multipliers OK
+bag_noodles multipliers OK
+avocado multipliers OK
+spray_bottle multipliers OK
+bag_rice multipliers OK
+sponge multipliers OK
+egg_raw multipliers OK
+egg_boiled multipliers OK
+tofu multipliers OK
+bread multipliers OK
+chips_bag multipliers OK
+banana multipliers OK
+tomato multipliers OK
+stress_ball multipliers OK
+pen multipliers OK
+knife multipliers OK
+bottle_empty multipliers OK
+dumbbell multipliers OK
+brick_real multipliers OK
+brick_foam multipliers OK
+opaque_empty multipliers OK
+opaque_full multipliers OK
+ball_hollow multipliers OK
+ball_solid multipliers OK
+pan_handle multipliers OK
+soap multipliers OK
+wet_glass multipliers OK
+ice_cube multipliers OK
+water_1l multipliers OK

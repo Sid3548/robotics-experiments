@@ -1,0 +1,37 @@
+PASS watertight base_universal.stl : watertight=True winding=True vol=151710
+PASS watertight pinion_universal.stl : watertight=True winding=True vol=4003
+PASS watertight shim_mg995.stl : 2 bodies, each watertight=[True, True]
+PASS watertight standoff_2p4mm_x4.stl : 4 bodies, each watertight=[True, True, True, True]
+PASS watertight rack_1.stl : watertight=True winding=True vol=14683
+PASS watertight rack_2.stl : watertight=True winding=True vol=14683
+PASS watertight finger_1.stl : watertight=True winding=True vol=37531
+PASS watertight finger_2.stl : watertight=True winding=True vol=37531
+PASS pinion teeth/OD unchanged (r>10.3) : diff volume outside r>10.3: removed 0.0000 mm3, added 0.0000 mm3; OD=27.00 vs 27.00
+PASS DS3218: envelope does not intersect base : intersection volume 0.000 mm3 (body bottom Y=-31.10, tab underside Y=-3.40, spline tip Y=16.25)
+PASS DS3218: horn DISC top at pinion servo-side face (Y=13.05) : disc top Y=13.050
+PASS DS3218: spline tip inside pinion hub recess : tip 3.20 mm above pinion face, recess depth 3.70
+PASS MG995+shim: envelope does not intersect base : intersection volume 0.000 mm3 (body bottom Y=-26.45, tab underside Y=0.35, spline tip Y=16.25)
+PASS MG995+shim: horn DISC top at pinion servo-side face (Y=13.05) : disc top Y=13.050
+PASS MG995+shim: spline tip inside pinion hub recess : tip 3.20 mm above pinion face, recess depth 3.70
+PASS DS3218: min clearance body->base per side : -X(near end)=0.30, +X(far end)=1.20, -Z=0.30, +Z=0.30 mm (target 0.2-0.4 nominal; far end bigger by design for MG995's longer body)
+PASS MG995+shim: min clearance body->base per side : -X(near end)=0.30, +X(far end)=0.30, -Z=0.30, +Z=0.30 mm (target 0.2-0.4 nominal; far end bigger by design for MG995's longer body)
+PASS screw pilot holes aligned with DS3218 tab hole pattern (49.5 x 10) : holes found [(-14.8, -5.0, 2.49), (-14.8, 5.0, 2.49), (34.7, -5.0, 2.49), (34.7, 5.0, 2.49)], spacing X=49.50 (target 49.5), Z=10.00 (target 10), max centre err 0.000, pilot dia 2.49
+PASS pinion vs base interference : 0.000 mm3
+PASS pinion meshes racks (no overlap at mesh phase) : pinion∩rack1=0.000, pinion∩rack2=0.000 mm3 (racks positioned x=3.5/1.0 mm, plate underside Y=33.1)
+PASS pinion face width inside rack tooth band : pinion Y 13.05..23.05, rack full-tooth band 13.05..23.05
+PASS racks clear of base : 0.000/0.000 mm3
+PASS DS3218: servo envelope clear of pinion : 0.000 mm3; case top Y=9.30 vs pinion face 13.05
+PASS MG995+shim: servo envelope clear of pinion : 0.000 mm3; case top Y=10.55 vs pinion face 13.05
+PASS pinion axis/recess centred on shaft axis (0,0) : recess centroid [(0.0, 0.0)]; servo spline axis x=0,z=0; original shaft opening Ø6.1 was at (0,0)
+PASS pinion web: bolt hole to tooth root >= 1.5 mm (structural, below head seat) : min web 2.070 mm (original 0.415); top 0.3 mm head-seat lip: 1.174 mm (>=1.0 required)
+PASS pinion head-seat lip >= 1.0 mm : 1.174 mm over the top 0.3 mm only
+PASS pinion ligament: hub recess to bolt holes >= 1.5 mm : min ligament 2.204 mm (original 1.501); recess dia 7.40, depth 3.70
+PASS bolt head clearance to rail underside >= 1.0 mm : rail seat Y 25.1 - (pinion outer face 23.05 - head seat 0.3 + head 1.1) = 1.25 mm
+PASS standoff underside gap >= 1.0 mm : DS3218 protrudes 1.20 mm below the -Y face; standoff 2.4 mm -> gap 1.20 mm (MG995+shim protrudes 0.00)
+PASS DS3218 lead exit (X=-10.0, Y=-22.5) has clear 5.4x8.4 path to the -X side face : 0 ray hits over 12 rays from exit to outside; tunnel Y -25.2..-19.8 (5.4 tall), Z +-4.2 (8.4 wide), X -50..-10.2; lead centre Y=-22.50 inside tunnel
+PASS cable tunnel does not touch pilot holes, base corner holes, rail seat : overlap pilot 0.000, corner holes 0.000, rail seat zone 0.000 mm3; tunnel removes 1318 mm3 of original material
+PASS rack phase: zero overlap through one tooth pitch (rack_1 x=3.5, rack_2 x=1.04) : rotation sign 1, worst overlap 0.0000 mm3 over 11 positions of a 4.712 mm pitch
+PASS centre screw insertion >= 1.5 d and flagged for shaft depth : M3x8: head bearing Y 19.65, spline tip Y 16.25, insertion into shaft 4.60 mm (min 1.5d = 4.5); shaft thread depth NOT SOURCED: screw bottoms if depth < 4.60; max safe length = 3.40 + thread_depth - 1.0
+PASS full stroke: no carriage/rack/rail/base/pinion collision, gap>=1.0, teeth engaged, from closed to open : D range -0.50..38.40 (D = dxb-dxa); per-rack travel 19.45 mm; wall-face separation 39.00..77.90 mm; pinion rotation 92.9 deg total; carriage gap at closed 1.00 mm; poses OK 39/48; closed-limit boolean check True
+PASS negative control: old phase is detected as a carriage collision : old phase: centres -8.739/13.404, separation 22.143, gap to 23.1 envelope -0.957 mm, envelope overlap volume 105.5 mm3 (Codex: 22.143 sep, 0.357 overlap at L=22.5)
+PASS negative control: pose 3 mm past the closed limit is flagged : gap -2.00 mm, rackA-rackB overlap 0.00 mm3

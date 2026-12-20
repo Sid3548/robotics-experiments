@@ -1,0 +1,2162 @@
+[
+  {
+    "object_id": "paper_airplane",
+    "trial": 0,
+    "mass_factor": 0.9932074697577544,
+    "mu_factor": 1.0452161532880062
+  },
+  {
+    "object_id": "paper_airplane",
+    "trial": 1,
+    "mass_factor": 0.9393225031070127,
+    "mu_factor": 0.9898900891893778
+  },
+  {
+    "object_id": "paper_airplane",
+    "trial": 2,
+    "mass_factor": 1.0958790065555972,
+    "mu_factor": 0.9009829438382827
+  },
+  {
+    "object_id": "paper_airplane",
+    "trial": 3,
+    "mass_factor": 1.0809414537194566,
+    "mu_factor": 1.0617129783467916
+  },
+  {
+    "object_id": "paper_airplane",
+    "trial": 4,
+    "mass_factor": 0.935465137045404,
+    "mu_factor": 0.9303048756431896
+  },
+  {
+    "object_id": "paper_airplane",
+    "trial": 5,
+    "mass_factor": 0.916774887636397,
+    "mu_factor": 0.8382211346046671
+  },
+  {
+    "object_id": "paper_airplane",
+    "trial": 6,
+    "mass_factor": 0.9045077667245702,
+    "mu_factor": 1.1069808517842261
+  },
+  {
+    "object_id": "paper_airplane",
+    "trial": 7,
+    "mass_factor": 0.9419028523695246,
+    "mu_factor": 0.9572319639089495
+  },
+  {
+    "object_id": "paper_airplane",
+    "trial": 8,
+    "mass_factor": 1.0520055884140338,
+    "mu_factor": 0.8424836434146943
+  },
+  {
+    "object_id": "paper_airplane",
+    "trial": 9,
+    "mass_factor": 0.9085612068495836,
+    "mu_factor": 0.938977931665931
+  },
+  {
+    "object_id": "paper_cup",
+    "trial": 0,
+    "mass_factor": 0.9786024405610936,
+    "mu_factor": 1.0850502204911117
+  },
+  {
+    "object_id": "paper_cup",
+    "trial": 1,
+    "mass_factor": 1.0776250225938868,
+    "mu_factor": 1.195433482556171
+  },
+  {
+    "object_id": "paper_cup",
+    "trial": 2,
+    "mass_factor": 1.0043960217318304,
+    "mu_factor": 0.9195171675877061
+  },
+  {
+    "object_id": "paper_cup",
+    "trial": 3,
+    "mass_factor": 0.9576374763767111,
+    "mu_factor": 1.1728699379268672
+  },
+  {
+    "object_id": "paper_cup",
+    "trial": 4,
+    "mass_factor": 0.9005941487759996,
+    "mu_factor": 1.0097209745197366
+  },
+  {
+    "object_id": "paper_cup",
+    "trial": 5,
+    "mass_factor": 1.024311490326512,
+    "mu_factor": 1.1765368172114015
+  },
+  {
+    "object_id": "paper_cup",
+    "trial": 6,
+    "mass_factor": 0.9756074142908312,
+    "mu_factor": 0.8876487186101256
+  },
+  {
+    "object_id": "paper_cup",
+    "trial": 7,
+    "mass_factor": 1.0502799276749653,
+    "mu_factor": 0.8183827093520383
+  },
+  {
+    "object_id": "paper_cup",
+    "trial": 8,
+    "mass_factor": 0.9705538277338303,
+    "mu_factor": 1.0843901178051392
+  },
+  {
+    "object_id": "paper_cup",
+    "trial": 9,
+    "mass_factor": 1.0794899754256546,
+    "mu_factor": 0.8736395505244459
+  },
+  {
+    "object_id": "dried_yuba",
+    "trial": 0,
+    "mass_factor": 1.0316253234666646,
+    "mu_factor": 0.8474409486069178
+  },
+  {
+    "object_id": "dried_yuba",
+    "trial": 1,
+    "mass_factor": 0.9677227912542745,
+    "mu_factor": 1.1342697755979576
+  },
+  {
+    "object_id": "dried_yuba",
+    "trial": 2,
+    "mass_factor": 1.042639177263371,
+    "mu_factor": 0.8170287953858152
+  },
+  {
+    "object_id": "dried_yuba",
+    "trial": 3,
+    "mass_factor": 1.0048155758081783,
+    "mu_factor": 1.185913559026689
+  },
+  {
+    "object_id": "dried_yuba",
+    "trial": 4,
+    "mass_factor": 1.0902801036392569,
+    "mu_factor": 1.1551355199751352
+  },
+  {
+    "object_id": "dried_yuba",
+    "trial": 5,
+    "mass_factor": 0.9543729634885296,
+    "mu_factor": 1.0328165545035446
+  },
+  {
+    "object_id": "dried_yuba",
+    "trial": 6,
+    "mass_factor": 1.0136931514384546,
+    "mu_factor": 1.1659248315260973
+  },
+  {
+    "object_id": "dried_yuba",
+    "trial": 7,
+    "mass_factor": 1.0522400133094756,
+    "mu_factor": 1.0239594235109586
+  },
+  {
+    "object_id": "dried_yuba",
+    "trial": 8,
+    "mass_factor": 1.0907494177489399,
+    "mu_factor": 1.0598881872827841
+  },
+  {
+    "object_id": "dried_yuba",
+    "trial": 9,
+    "mass_factor": 1.0151526577774068,
+    "mu_factor": 1.0675295405946592
+  },
+  {
+    "object_id": "raspberry",
+    "trial": 0,
+    "mass_factor": 0.9087095228422415,
+    "mu_factor": 0.8746496427710184
+  },
+  {
+    "object_id": "raspberry",
+    "trial": 1,
+    "mass_factor": 1.04613085098327,
+    "mu_factor": 0.8997672959149589
+  },
+  {
+    "object_id": "raspberry",
+    "trial": 2,
+    "mass_factor": 1.0301557080197044,
+    "mu_factor": 1.0267546723101963
+  },
+  {
+    "object_id": "raspberry",
+    "trial": 3,
+    "mass_factor": 1.0364618216802735,
+    "mu_factor": 0.8390331888370376
+  },
+  {
+    "object_id": "raspberry",
+    "trial": 4,
+    "mass_factor": 0.9885620084583718,
+    "mu_factor": 1.0021828019434498
+  },
+  {
+    "object_id": "raspberry",
+    "trial": 5,
+    "mass_factor": 0.9267213865140708,
+    "mu_factor": 1.1678567398337896
+  },
+  {
+    "object_id": "raspberry",
+    "trial": 6,
+    "mass_factor": 1.0244656677317103,
+    "mu_factor": 0.9575046180542885
+  },
+  {
+    "object_id": "raspberry",
+    "trial": 7,
+    "mass_factor": 1.0347860377769942,
+    "mu_factor": 1.0455601967809185
+  },
+  {
+    "object_id": "raspberry",
+    "trial": 8,
+    "mass_factor": 1.0540449866592787,
+    "mu_factor": 1.0507176543002117
+  },
+  {
+    "object_id": "raspberry",
+    "trial": 9,
+    "mass_factor": 0.9274034190251844,
+    "mu_factor": 0.9578203289957619
+  },
+  {
+    "object_id": "hard_taco",
+    "trial": 0,
+    "mass_factor": 0.9339877365456537,
+    "mu_factor": 0.9513846814277158
+  },
+  {
+    "object_id": "hard_taco",
+    "trial": 1,
+    "mass_factor": 0.9757813065798921,
+    "mu_factor": 1.0451194954324798
+  },
+  {
+    "object_id": "hard_taco",
+    "trial": 2,
+    "mass_factor": 1.0678059694647717,
+    "mu_factor": 0.996523720779438
+  },
+  {
+    "object_id": "hard_taco",
+    "trial": 3,
+    "mass_factor": 1.0630257629589777,
+    "mu_factor": 1.1631476618734158
+  },
+  {
+    "object_id": "hard_taco",
+    "trial": 4,
+    "mass_factor": 1.0116871822167812,
+    "mu_factor": 0.8730323103597234
+  },
+  {
+    "object_id": "hard_taco",
+    "trial": 5,
+    "mass_factor": 1.0759235382098942,
+    "mu_factor": 1.0588688086918336
+  },
+  {
+    "object_id": "hard_taco",
+    "trial": 6,
+    "mass_factor": 1.054537165917346,
+    "mu_factor": 0.9550298616430752
+  },
+  {
+    "object_id": "hard_taco",
+    "trial": 7,
+    "mass_factor": 1.0237140337651696,
+    "mu_factor": 0.9227322175437289
+  },
+  {
+    "object_id": "hard_taco",
+    "trial": 8,
+    "mass_factor": 1.0985275148508389,
+    "mu_factor": 1.1513527693072227
+  },
+  {
+    "object_id": "hard_taco",
+    "trial": 9,
+    "mass_factor": 1.0639875326927832,
+    "mu_factor": 0.8855845149196513
+  },
+  {
+    "object_id": "mandarin",
+    "trial": 0,
+    "mass_factor": 1.076195082720325,
+    "mu_factor": 0.810438985129348
+  },
+  {
+    "object_id": "mandarin",
+    "trial": 1,
+    "mass_factor": 0.9265976804991884,
+    "mu_factor": 1.1822023992698332
+  },
+  {
+    "object_id": "mandarin",
+    "trial": 2,
+    "mass_factor": 1.0234223491257042,
+    "mu_factor": 1.0770397972106498
+  },
+  {
+    "object_id": "mandarin",
+    "trial": 3,
+    "mass_factor": 1.005329029157842,
+    "mu_factor": 0.9521885558524605
+  },
+  {
+    "object_id": "mandarin",
+    "trial": 4,
+    "mass_factor": 1.0907495552215416,
+    "mu_factor": 1.1135104006606544
+  },
+  {
+    "object_id": "mandarin",
+    "trial": 5,
+    "mass_factor": 0.9619441884412643,
+    "mu_factor": 1.0270331078763337
+  },
+  {
+    "object_id": "mandarin",
+    "trial": 6,
+    "mass_factor": 1.0637667044873869,
+    "mu_factor": 0.8148792087669283
+  },
+  {
+    "object_id": "mandarin",
+    "trial": 7,
+    "mass_factor": 1.0606969460066251,
+    "mu_factor": 0.8147161297803459
+  },
+  {
+    "object_id": "mandarin",
+    "trial": 8,
+    "mass_factor": 1.0446708185085256,
+    "mu_factor": 1.0820896164492617
+  },
+  {
+    "object_id": "mandarin",
+    "trial": 9,
+    "mass_factor": 0.9313226160578276,
+    "mu_factor": 1.1003382693153845
+  },
+  {
+    "object_id": "stuffed_toy",
+    "trial": 0,
+    "mass_factor": 0.930925843137704,
+    "mu_factor": 0.8814186214043551
+  },
+  {
+    "object_id": "stuffed_toy",
+    "trial": 1,
+    "mass_factor": 0.9074878442654544,
+    "mu_factor": 1.1275875439017216
+  },
+  {
+    "object_id": "stuffed_toy",
+    "trial": 2,
+    "mass_factor": 1.080434405746837,
+    "mu_factor": 1.1521933341132446
+  },
+  {
+    "object_id": "stuffed_toy",
+    "trial": 3,
+    "mass_factor": 0.9658172782435605,
+    "mu_factor": 0.8521842437328829
+  },
+  {
+    "object_id": "stuffed_toy",
+    "trial": 4,
+    "mass_factor": 0.9609869437125512,
+    "mu_factor": 0.9146536817022447
+  },
+  {
+    "object_id": "stuffed_toy",
+    "trial": 5,
+    "mass_factor": 0.9790850445495303,
+    "mu_factor": 1.1249024972396922
+  },
+  {
+    "object_id": "stuffed_toy",
+    "trial": 6,
+    "mass_factor": 1.0273385348190414,
+    "mu_factor": 0.9169993387786005
+  },
+  {
+    "object_id": "stuffed_toy",
+    "trial": 7,
+    "mass_factor": 1.083337792006203,
+    "mu_factor": 0.9448086341647521
+  },
+  {
+    "object_id": "stuffed_toy",
+    "trial": 8,
+    "mass_factor": 0.962921276046524,
+    "mu_factor": 1.0771320056017175
+  },
+  {
+    "object_id": "stuffed_toy",
+    "trial": 9,
+    "mass_factor": 1.0111582428072923,
+    "mu_factor": 1.146145747446045
+  },
+  {
+    "object_id": "cup_water",
+    "trial": 0,
+    "mass_factor": 0.9644594253269149,
+    "mu_factor": 1.078249370857279
+  },
+  {
+    "object_id": "cup_water",
+    "trial": 1,
+    "mass_factor": 1.0590708817429444,
+    "mu_factor": 0.8878500920876338
+  },
+  {
+    "object_id": "cup_water",
+    "trial": 2,
+    "mass_factor": 0.9770556120459303,
+    "mu_factor": 1.130527605077314
+  },
+  {
+    "object_id": "cup_water",
+    "trial": 3,
+    "mass_factor": 1.0279065326057393,
+    "mu_factor": 1.0573588630892636
+  },
+  {
+    "object_id": "cup_water",
+    "trial": 4,
+    "mass_factor": 0.9134940778973596,
+    "mu_factor": 0.9747942018242101
+  },
+  {
+    "object_id": "cup_water",
+    "trial": 5,
+    "mass_factor": 0.9542362760794764,
+    "mu_factor": 1.0989369822797082
+  },
+  {
+    "object_id": "cup_water",
+    "trial": 6,
+    "mass_factor": 1.0080819686653455,
+    "mu_factor": 0.9550657124124451
+  },
+  {
+    "object_id": "cup_water",
+    "trial": 7,
+    "mass_factor": 0.950861118394376,
+    "mu_factor": 0.9250661298288239
+  },
+  {
+    "object_id": "cup_water",
+    "trial": 8,
+    "mass_factor": 0.9964165165365054,
+    "mu_factor": 1.1937870927447187
+  },
+  {
+    "object_id": "cup_water",
+    "trial": 9,
+    "mass_factor": 1.088808758792306,
+    "mu_factor": 0.8786408997739954
+  },
+  {
+    "object_id": "bag_noodles",
+    "trial": 0,
+    "mass_factor": 0.9522092176263857,
+    "mu_factor": 1.078373947478638
+  },
+  {
+    "object_id": "bag_noodles",
+    "trial": 1,
+    "mass_factor": 1.0283400390630033,
+    "mu_factor": 0.9425228088364649
+  },
+  {
+    "object_id": "bag_noodles",
+    "trial": 2,
+    "mass_factor": 1.0292943268451,
+    "mu_factor": 0.8538196516543668
+  },
+  {
+    "object_id": "bag_noodles",
+    "trial": 3,
+    "mass_factor": 1.006235473620797,
+    "mu_factor": 0.8258373161254463
+  },
+  {
+    "object_id": "bag_noodles",
+    "trial": 4,
+    "mass_factor": 0.9172823976385471,
+    "mu_factor": 0.9112728415515395
+  },
+  {
+    "object_id": "bag_noodles",
+    "trial": 5,
+    "mass_factor": 1.0879575791691825,
+    "mu_factor": 1.1277082205708011
+  },
+  {
+    "object_id": "bag_noodles",
+    "trial": 6,
+    "mass_factor": 1.0810003113171311,
+    "mu_factor": 1.012630161049587
+  },
+  {
+    "object_id": "bag_noodles",
+    "trial": 7,
+    "mass_factor": 1.0466274642577205,
+    "mu_factor": 0.928381738256133
+  },
+  {
+    "object_id": "bag_noodles",
+    "trial": 8,
+    "mass_factor": 1.046590521995801,
+    "mu_factor": 1.1918401880543403
+  },
+  {
+    "object_id": "bag_noodles",
+    "trial": 9,
+    "mass_factor": 1.0810878834542739,
+    "mu_factor": 1.1890792738852478
+  },
+  {
+    "object_id": "avocado",
+    "trial": 0,
+    "mass_factor": 1.0335174436539607,
+    "mu_factor": 0.8765962040234441
+  },
+  {
+    "object_id": "avocado",
+    "trial": 1,
+    "mass_factor": 0.9421205542634382,
+    "mu_factor": 1.187264434637164
+  },
+  {
+    "object_id": "avocado",
+    "trial": 2,
+    "mass_factor": 0.9119904489098611,
+    "mu_factor": 0.9744823692447637
+  },
+  {
+    "object_id": "avocado",
+    "trial": 3,
+    "mass_factor": 1.0065967907909434,
+    "mu_factor": 1.0028331950098142
+  },
+  {
+    "object_id": "avocado",
+    "trial": 4,
+    "mass_factor": 0.9065952824680914,
+    "mu_factor": 1.1158177585135876
+  },
+  {
+    "object_id": "avocado",
+    "trial": 5,
+    "mass_factor": 0.954013187476078,
+    "mu_factor": 1.0575692541408113
+  },
+  {
+    "object_id": "avocado",
+    "trial": 6,
+    "mass_factor": 1.087030935793845,
+    "mu_factor": 1.0747366682450783
+  },
+  {
+    "object_id": "avocado",
+    "trial": 7,
+    "mass_factor": 1.036377111735226,
+    "mu_factor": 0.8572755897943835
+  },
+  {
+    "object_id": "avocado",
+    "trial": 8,
+    "mass_factor": 0.930650612689101,
+    "mu_factor": 0.8403452437514919
+  },
+  {
+    "object_id": "avocado",
+    "trial": 9,
+    "mass_factor": 0.9722614135108916,
+    "mu_factor": 1.0744006094021084
+  },
+  {
+    "object_id": "spray_bottle",
+    "trial": 0,
+    "mass_factor": 1.0982718612452305,
+    "mu_factor": 1.0294652033433276
+  },
+  {
+    "object_id": "spray_bottle",
+    "trial": 1,
+    "mass_factor": 0.9293746994738531,
+    "mu_factor": 0.8615289173316782
+  },
+  {
+    "object_id": "spray_bottle",
+    "trial": 2,
+    "mass_factor": 0.9411416917387972,
+    "mu_factor": 1.0479989156748286
+  },
+  {
+    "object_id": "spray_bottle",
+    "trial": 3,
+    "mass_factor": 1.0416026549597273,
+    "mu_factor": 0.9059259388593136
+  },
+  {
+    "object_id": "spray_bottle",
+    "trial": 4,
+    "mass_factor": 1.051028238690125,
+    "mu_factor": 0.9065908846821978
+  },
+  {
+    "object_id": "spray_bottle",
+    "trial": 5,
+    "mass_factor": 0.9783902632073905,
+    "mu_factor": 1.0353385873768588
+  },
+  {
+    "object_id": "spray_bottle",
+    "trial": 6,
+    "mass_factor": 1.0054276614601574,
+    "mu_factor": 1.0332769577898118
+  },
+  {
+    "object_id": "spray_bottle",
+    "trial": 7,
+    "mass_factor": 0.962892172070641,
+    "mu_factor": 0.8064021932697522
+  },
+  {
+    "object_id": "spray_bottle",
+    "trial": 8,
+    "mass_factor": 1.0717410291548333,
+    "mu_factor": 0.8416291486649157
+  },
+  {
+    "object_id": "spray_bottle",
+    "trial": 9,
+    "mass_factor": 1.0384785917763983,
+    "mu_factor": 1.0353752519818777
+  },
+  {
+    "object_id": "bag_rice",
+    "trial": 0,
+    "mass_factor": 1.0117023729120231,
+    "mu_factor": 1.043133592733622
+  },
+  {
+    "object_id": "bag_rice",
+    "trial": 1,
+    "mass_factor": 1.045177349262442,
+    "mu_factor": 1.1945586776889443
+  },
+  {
+    "object_id": "bag_rice",
+    "trial": 2,
+    "mass_factor": 1.03266675846842,
+    "mu_factor": 1.159216489983925
+  },
+  {
+    "object_id": "bag_rice",
+    "trial": 3,
+    "mass_factor": 0.9443630720437121,
+    "mu_factor": 1.0127203722610012
+  },
+  {
+    "object_id": "bag_rice",
+    "trial": 4,
+    "mass_factor": 0.9927963111842467,
+    "mu_factor": 0.8706287979738415
+  },
+  {
+    "object_id": "bag_rice",
+    "trial": 5,
+    "mass_factor": 1.052772824727757,
+    "mu_factor": 1.103139585549
+  },
+  {
+    "object_id": "bag_rice",
+    "trial": 6,
+    "mass_factor": 0.9942674682655923,
+    "mu_factor": 0.8031729832665352
+  },
+  {
+    "object_id": "bag_rice",
+    "trial": 7,
+    "mass_factor": 0.9207347183715519,
+    "mu_factor": 0.9320452311105557
+  },
+  {
+    "object_id": "bag_rice",
+    "trial": 8,
+    "mass_factor": 1.0041971296918497,
+    "mu_factor": 0.8773628648129513
+  },
+  {
+    "object_id": "bag_rice",
+    "trial": 9,
+    "mass_factor": 0.969163970985021,
+    "mu_factor": 1.1562286671970556
+  },
+  {
+    "object_id": "sponge",
+    "trial": 0,
+    "mass_factor": 1.0382709969549282,
+    "mu_factor": 1.0237376810986907
+  },
+  {
+    "object_id": "sponge",
+    "trial": 1,
+    "mass_factor": 0.9950693036997277,
+    "mu_factor": 1.189347026394565
+  },
+  {
+    "object_id": "sponge",
+    "trial": 2,
+    "mass_factor": 1.0424274388253199,
+    "mu_factor": 1.1639137032529958
+  },
+  {
+    "object_id": "sponge",
+    "trial": 3,
+    "mass_factor": 0.9670083744193366,
+    "mu_factor": 1.0333965576832467
+  },
+  {
+    "object_id": "sponge",
+    "trial": 4,
+    "mass_factor": 1.0934691727496968,
+    "mu_factor": 0.887963027820036
+  },
+  {
+    "object_id": "sponge",
+    "trial": 5,
+    "mass_factor": 0.9714333895022749,
+    "mu_factor": 0.8104246639584121
+  },
+  {
+    "object_id": "sponge",
+    "trial": 6,
+    "mass_factor": 0.9944320780134634,
+    "mu_factor": 1.0998456731274506
+  },
+  {
+    "object_id": "sponge",
+    "trial": 7,
+    "mass_factor": 0.9352099710502436,
+    "mu_factor": 1.079753625378517
+  },
+  {
+    "object_id": "sponge",
+    "trial": 8,
+    "mass_factor": 0.9588048089031681,
+    "mu_factor": 0.8019491839504013
+  },
+  {
+    "object_id": "sponge",
+    "trial": 9,
+    "mass_factor": 0.925861048262921,
+    "mu_factor": 0.9936433467575356
+  },
+  {
+    "object_id": "egg_raw",
+    "trial": 0,
+    "mass_factor": 0.9386993405454582,
+    "mu_factor": 0.8539042649791663
+  },
+  {
+    "object_id": "egg_raw",
+    "trial": 1,
+    "mass_factor": 1.07824327976917,
+    "mu_factor": 1.193383019412007
+  },
+  {
+    "object_id": "egg_raw",
+    "trial": 2,
+    "mass_factor": 1.0037547909575981,
+    "mu_factor": 1.1641455570532848
+  },
+  {
+    "object_id": "egg_raw",
+    "trial": 3,
+    "mass_factor": 1.0660234187918243,
+    "mu_factor": 1.0508031608804114
+  },
+  {
+    "object_id": "egg_raw",
+    "trial": 4,
+    "mass_factor": 0.9924501064245789,
+    "mu_factor": 1.0216015726851746
+  },
+  {
+    "object_id": "egg_raw",
+    "trial": 5,
+    "mass_factor": 0.9227414653524688,
+    "mu_factor": 1.0289386681735284
+  },
+  {
+    "object_id": "egg_raw",
+    "trial": 6,
+    "mass_factor": 1.0253498582864513,
+    "mu_factor": 0.9002267561222279
+  },
+  {
+    "object_id": "egg_raw",
+    "trial": 7,
+    "mass_factor": 0.9479178621269839,
+    "mu_factor": 0.8235764888770639
+  },
+  {
+    "object_id": "egg_raw",
+    "trial": 8,
+    "mass_factor": 0.9994267090335582,
+    "mu_factor": 1.1222969762359554
+  },
+  {
+    "object_id": "egg_raw",
+    "trial": 9,
+    "mass_factor": 0.9018599715713188,
+    "mu_factor": 1.0506742971166152
+  },
+  {
+    "object_id": "egg_boiled",
+    "trial": 0,
+    "mass_factor": 1.0539793381089229,
+    "mu_factor": 0.9849813312589045
+  },
+  {
+    "object_id": "egg_boiled",
+    "trial": 1,
+    "mass_factor": 0.9328554184119062,
+    "mu_factor": 0.8478492874415308
+  },
+  {
+    "object_id": "egg_boiled",
+    "trial": 2,
+    "mass_factor": 1.0172121560559262,
+    "mu_factor": 0.9021085656195929
+  },
+  {
+    "object_id": "egg_boiled",
+    "trial": 3,
+    "mass_factor": 1.0970940470580213,
+    "mu_factor": 1.1274280424523382
+  },
+  {
+    "object_id": "egg_boiled",
+    "trial": 4,
+    "mass_factor": 0.9898767197850842,
+    "mu_factor": 0.9914277485946116
+  },
+  {
+    "object_id": "egg_boiled",
+    "trial": 5,
+    "mass_factor": 1.0225690819338376,
+    "mu_factor": 1.0058121953499646
+  },
+  {
+    "object_id": "egg_boiled",
+    "trial": 6,
+    "mass_factor": 0.9197164117330195,
+    "mu_factor": 0.9314999692229301
+  },
+  {
+    "object_id": "egg_boiled",
+    "trial": 7,
+    "mass_factor": 0.9758280496678134,
+    "mu_factor": 0.8433834067986229
+  },
+  {
+    "object_id": "egg_boiled",
+    "trial": 8,
+    "mass_factor": 1.0992490859444497,
+    "mu_factor": 1.1060206302260978
+  },
+  {
+    "object_id": "egg_boiled",
+    "trial": 9,
+    "mass_factor": 1.069880640622395,
+    "mu_factor": 0.9891452119720943
+  },
+  {
+    "object_id": "tofu",
+    "trial": 0,
+    "mass_factor": 0.9924604213022983,
+    "mu_factor": 1.0886182384421597
+  },
+  {
+    "object_id": "tofu",
+    "trial": 1,
+    "mass_factor": 1.0138106893019878,
+    "mu_factor": 1.194147709142061
+  },
+  {
+    "object_id": "tofu",
+    "trial": 2,
+    "mass_factor": 1.0279126646579615,
+    "mu_factor": 1.0508899330335488
+  },
+  {
+    "object_id": "tofu",
+    "trial": 3,
+    "mass_factor": 0.9692838778280047,
+    "mu_factor": 1.0616070947306828
+  },
+  {
+    "object_id": "tofu",
+    "trial": 4,
+    "mass_factor": 0.9067740542520495,
+    "mu_factor": 1.1334463294451003
+  },
+  {
+    "object_id": "tofu",
+    "trial": 5,
+    "mass_factor": 1.0727330861705662,
+    "mu_factor": 0.8897907153219904
+  },
+  {
+    "object_id": "tofu",
+    "trial": 6,
+    "mass_factor": 1.0322176013634203,
+    "mu_factor": 1.0376430666237366
+  },
+  {
+    "object_id": "tofu",
+    "trial": 7,
+    "mass_factor": 1.0211938717067586,
+    "mu_factor": 1.1478972606450233
+  },
+  {
+    "object_id": "tofu",
+    "trial": 8,
+    "mass_factor": 1.0161015556051682,
+    "mu_factor": 0.8157669852426231
+  },
+  {
+    "object_id": "tofu",
+    "trial": 9,
+    "mass_factor": 1.0789100151876558,
+    "mu_factor": 1.179103035505095
+  },
+  {
+    "object_id": "bread",
+    "trial": 0,
+    "mass_factor": 1.0638973501488507,
+    "mu_factor": 1.1465203297000863
+  },
+  {
+    "object_id": "bread",
+    "trial": 1,
+    "mass_factor": 0.9927938758048224,
+    "mu_factor": 0.8541179277190757
+  },
+  {
+    "object_id": "bread",
+    "trial": 2,
+    "mass_factor": 1.0813136191923078,
+    "mu_factor": 1.0907745968756952
+  },
+  {
+    "object_id": "bread",
+    "trial": 3,
+    "mass_factor": 1.089808892717296,
+    "mu_factor": 1.1381781154936232
+  },
+  {
+    "object_id": "bread",
+    "trial": 4,
+    "mass_factor": 1.0155005623561377,
+    "mu_factor": 1.165318336210016
+  },
+  {
+    "object_id": "bread",
+    "trial": 5,
+    "mass_factor": 0.9574795153476884,
+    "mu_factor": 1.1343775841455357
+  },
+  {
+    "object_id": "bread",
+    "trial": 6,
+    "mass_factor": 0.921120756339994,
+    "mu_factor": 0.8759969371801661
+  },
+  {
+    "object_id": "bread",
+    "trial": 7,
+    "mass_factor": 1.069698235910937,
+    "mu_factor": 0.8725701406331444
+  },
+  {
+    "object_id": "bread",
+    "trial": 8,
+    "mass_factor": 1.0529063626519248,
+    "mu_factor": 1.0055525808786232
+  },
+  {
+    "object_id": "bread",
+    "trial": 9,
+    "mass_factor": 1.0942281661891538,
+    "mu_factor": 1.0121373906985136
+  },
+  {
+    "object_id": "chips_bag",
+    "trial": 0,
+    "mass_factor": 0.9106956408139935,
+    "mu_factor": 1.1318585052048216
+  },
+  {
+    "object_id": "chips_bag",
+    "trial": 1,
+    "mass_factor": 1.0994197171840079,
+    "mu_factor": 1.0915965164025214
+  },
+  {
+    "object_id": "chips_bag",
+    "trial": 2,
+    "mass_factor": 0.9071444219294412,
+    "mu_factor": 1.1402633174553949
+  },
+  {
+    "object_id": "chips_bag",
+    "trial": 3,
+    "mass_factor": 0.9965357991869281,
+    "mu_factor": 1.0771553006180685
+  },
+  {
+    "object_id": "chips_bag",
+    "trial": 4,
+    "mass_factor": 1.0381821636963702,
+    "mu_factor": 1.1681089013393264
+  },
+  {
+    "object_id": "chips_bag",
+    "trial": 5,
+    "mass_factor": 0.9543677858900419,
+    "mu_factor": 1.143959638771576
+  },
+  {
+    "object_id": "chips_bag",
+    "trial": 6,
+    "mass_factor": 0.9139594442053898,
+    "mu_factor": 0.8796741212468532
+  },
+  {
+    "object_id": "chips_bag",
+    "trial": 7,
+    "mass_factor": 0.9882994553227458,
+    "mu_factor": 0.8702675043072948
+  },
+  {
+    "object_id": "chips_bag",
+    "trial": 8,
+    "mass_factor": 1.010041202493272,
+    "mu_factor": 1.002096176713936
+  },
+  {
+    "object_id": "chips_bag",
+    "trial": 9,
+    "mass_factor": 0.9068832812040349,
+    "mu_factor": 0.9398241321354553
+  },
+  {
+    "object_id": "banana",
+    "trial": 0,
+    "mass_factor": 1.0989999081581585,
+    "mu_factor": 0.8499193303990111
+  },
+  {
+    "object_id": "banana",
+    "trial": 1,
+    "mass_factor": 0.9954713124561456,
+    "mu_factor": 1.1153512150898552
+  },
+  {
+    "object_id": "banana",
+    "trial": 2,
+    "mass_factor": 0.9829794599913125,
+    "mu_factor": 0.941883327059495
+  },
+  {
+    "object_id": "banana",
+    "trial": 3,
+    "mass_factor": 0.9076043993076391,
+    "mu_factor": 0.8271661408784617
+  },
+  {
+    "object_id": "banana",
+    "trial": 4,
+    "mass_factor": 0.9659557502912266,
+    "mu_factor": 1.1053434591524776
+  },
+  {
+    "object_id": "banana",
+    "trial": 5,
+    "mass_factor": 1.0634782744909392,
+    "mu_factor": 1.0804553322915156
+  },
+  {
+    "object_id": "banana",
+    "trial": 6,
+    "mass_factor": 0.909689822704273,
+    "mu_factor": 0.9776334708908904
+  },
+  {
+    "object_id": "banana",
+    "trial": 7,
+    "mass_factor": 1.0418033198332055,
+    "mu_factor": 0.9611848071891591
+  },
+  {
+    "object_id": "banana",
+    "trial": 8,
+    "mass_factor": 0.9991126192337724,
+    "mu_factor": 1.189811183821692
+  },
+  {
+    "object_id": "banana",
+    "trial": 9,
+    "mass_factor": 1.0073959573889075,
+    "mu_factor": 0.8437615782388604
+  },
+  {
+    "object_id": "tomato",
+    "trial": 0,
+    "mass_factor": 0.9800775763632332,
+    "mu_factor": 1.108830350605634
+  },
+  {
+    "object_id": "tomato",
+    "trial": 1,
+    "mass_factor": 1.0817210474758403,
+    "mu_factor": 0.9873014074610166
+  },
+  {
+    "object_id": "tomato",
+    "trial": 2,
+    "mass_factor": 1.0103291076713612,
+    "mu_factor": 1.1999430858628979
+  },
+  {
+    "object_id": "tomato",
+    "trial": 3,
+    "mass_factor": 1.0649469320634795,
+    "mu_factor": 0.9946093197966854
+  },
+  {
+    "object_id": "tomato",
+    "trial": 4,
+    "mass_factor": 0.9855921442085337,
+    "mu_factor": 1.038314120049268
+  },
+  {
+    "object_id": "tomato",
+    "trial": 5,
+    "mass_factor": 0.9372569741345699,
+    "mu_factor": 0.9704573360558206
+  },
+  {
+    "object_id": "tomato",
+    "trial": 6,
+    "mass_factor": 1.0782060738037973,
+    "mu_factor": 0.8167533220703118
+  },
+  {
+    "object_id": "tomato",
+    "trial": 7,
+    "mass_factor": 0.9080519657062287,
+    "mu_factor": 1.0390781733339562
+  },
+  {
+    "object_id": "tomato",
+    "trial": 8,
+    "mass_factor": 1.0607274365564914,
+    "mu_factor": 1.13357429215881
+  },
+  {
+    "object_id": "tomato",
+    "trial": 9,
+    "mass_factor": 1.0403645250565732,
+    "mu_factor": 1.1497447203156288
+  },
+  {
+    "object_id": "stress_ball",
+    "trial": 0,
+    "mass_factor": 1.0879214520509937,
+    "mu_factor": 1.0986443150438294
+  },
+  {
+    "object_id": "stress_ball",
+    "trial": 1,
+    "mass_factor": 0.9967033446215473,
+    "mu_factor": 0.869954745646171
+  },
+  {
+    "object_id": "stress_ball",
+    "trial": 2,
+    "mass_factor": 1.0401859641899411,
+    "mu_factor": 1.0875265941021057
+  },
+  {
+    "object_id": "stress_ball",
+    "trial": 3,
+    "mass_factor": 0.9737769311161343,
+    "mu_factor": 1.1358148385255031
+  },
+  {
+    "object_id": "stress_ball",
+    "trial": 4,
+    "mass_factor": 1.0900162107051607,
+    "mu_factor": 0.8069849754731966
+  },
+  {
+    "object_id": "stress_ball",
+    "trial": 5,
+    "mass_factor": 1.0118396503422935,
+    "mu_factor": 0.9542370113288835
+  },
+  {
+    "object_id": "stress_ball",
+    "trial": 6,
+    "mass_factor": 1.0023831075343375,
+    "mu_factor": 1.1293080600658707
+  },
+  {
+    "object_id": "stress_ball",
+    "trial": 7,
+    "mass_factor": 1.0032986783156363,
+    "mu_factor": 1.0757983743571344
+  },
+  {
+    "object_id": "stress_ball",
+    "trial": 8,
+    "mass_factor": 1.0854121548914293,
+    "mu_factor": 1.0902112528972348
+  },
+  {
+    "object_id": "stress_ball",
+    "trial": 9,
+    "mass_factor": 1.0793686503030413,
+    "mu_factor": 1.1013934048303538
+  },
+  {
+    "object_id": "pen",
+    "trial": 0,
+    "mass_factor": 1.0226331352753333,
+    "mu_factor": 1.0292937203237045
+  },
+  {
+    "object_id": "pen",
+    "trial": 1,
+    "mass_factor": 1.0901896481559552,
+    "mu_factor": 1.061130101199723
+  },
+  {
+    "object_id": "pen",
+    "trial": 2,
+    "mass_factor": 1.0393519993629838,
+    "mu_factor": 1.162195249010144
+  },
+  {
+    "object_id": "pen",
+    "trial": 3,
+    "mass_factor": 1.0804149082721037,
+    "mu_factor": 0.8103131307199551
+  },
+  {
+    "object_id": "pen",
+    "trial": 4,
+    "mass_factor": 1.0931662474129324,
+    "mu_factor": 1.1138498454495083
+  },
+  {
+    "object_id": "pen",
+    "trial": 5,
+    "mass_factor": 1.0737586447095564,
+    "mu_factor": 0.9880170830798953
+  },
+  {
+    "object_id": "pen",
+    "trial": 6,
+    "mass_factor": 0.9727411281317984,
+    "mu_factor": 0.9638629293984591
+  },
+  {
+    "object_id": "pen",
+    "trial": 7,
+    "mass_factor": 1.0383212666744983,
+    "mu_factor": 1.183012010489026
+  },
+  {
+    "object_id": "pen",
+    "trial": 8,
+    "mass_factor": 1.0627975113045478,
+    "mu_factor": 0.9125518488648149
+  },
+  {
+    "object_id": "pen",
+    "trial": 9,
+    "mass_factor": 1.002982708044547,
+    "mu_factor": 1.0224978264605722
+  },
+  {
+    "object_id": "knife",
+    "trial": 0,
+    "mass_factor": 1.071168210795376,
+    "mu_factor": 1.1631741235850868
+  },
+  {
+    "object_id": "knife",
+    "trial": 1,
+    "mass_factor": 1.0450638609505847,
+    "mu_factor": 0.9285552032250336
+  },
+  {
+    "object_id": "knife",
+    "trial": 2,
+    "mass_factor": 1.0202666296591676,
+    "mu_factor": 0.8417027316291171
+  },
+  {
+    "object_id": "knife",
+    "trial": 3,
+    "mass_factor": 1.0197935154437943,
+    "mu_factor": 0.8569206256952088
+  },
+  {
+    "object_id": "knife",
+    "trial": 4,
+    "mass_factor": 0.9461159799335862,
+    "mu_factor": 1.0703355720849708
+  },
+  {
+    "object_id": "knife",
+    "trial": 5,
+    "mass_factor": 0.974347809718716,
+    "mu_factor": 0.8458342152184999
+  },
+  {
+    "object_id": "knife",
+    "trial": 6,
+    "mass_factor": 1.0025599694357377,
+    "mu_factor": 1.1733762660108908
+  },
+  {
+    "object_id": "knife",
+    "trial": 7,
+    "mass_factor": 1.0951434521041012,
+    "mu_factor": 1.169544959142592
+  },
+  {
+    "object_id": "knife",
+    "trial": 8,
+    "mass_factor": 1.0618596928729391,
+    "mu_factor": 1.1259005798295247
+  },
+  {
+    "object_id": "knife",
+    "trial": 9,
+    "mass_factor": 1.0998283144452674,
+    "mu_factor": 0.8587808392409272
+  },
+  {
+    "object_id": "bottle_empty",
+    "trial": 0,
+    "mass_factor": 1.0203449801699704,
+    "mu_factor": 0.8831645046102768
+  },
+  {
+    "object_id": "bottle_empty",
+    "trial": 1,
+    "mass_factor": 1.014927139346383,
+    "mu_factor": 1.15369572259938
+  },
+  {
+    "object_id": "bottle_empty",
+    "trial": 2,
+    "mass_factor": 0.9147671093068758,
+    "mu_factor": 1.0048063729598522
+  },
+  {
+    "object_id": "bottle_empty",
+    "trial": 3,
+    "mass_factor": 1.0701625151733531,
+    "mu_factor": 1.0327154583397171
+  },
+  {
+    "object_id": "bottle_empty",
+    "trial": 4,
+    "mass_factor": 1.0826367760621103,
+    "mu_factor": 0.9501874111247781
+  },
+  {
+    "object_id": "bottle_empty",
+    "trial": 5,
+    "mass_factor": 0.9616033785098614,
+    "mu_factor": 1.0600156259443008
+  },
+  {
+    "object_id": "bottle_empty",
+    "trial": 6,
+    "mass_factor": 0.9452909474151262,
+    "mu_factor": 0.9881290636560424
+  },
+  {
+    "object_id": "bottle_empty",
+    "trial": 7,
+    "mass_factor": 1.05745123425661,
+    "mu_factor": 1.005764082858153
+  },
+  {
+    "object_id": "bottle_empty",
+    "trial": 8,
+    "mass_factor": 1.0133403754508996,
+    "mu_factor": 0.8498663093699074
+  },
+  {
+    "object_id": "bottle_empty",
+    "trial": 9,
+    "mass_factor": 1.0574982245306646,
+    "mu_factor": 1.1533842847860707
+  },
+  {
+    "object_id": "dumbbell",
+    "trial": 0,
+    "mass_factor": 1.0488477487049137,
+    "mu_factor": 1.1869031546135178
+  },
+  {
+    "object_id": "dumbbell",
+    "trial": 1,
+    "mass_factor": 1.015325826887254,
+    "mu_factor": 0.871844581454017
+  },
+  {
+    "object_id": "dumbbell",
+    "trial": 2,
+    "mass_factor": 1.0089476903634182,
+    "mu_factor": 0.9424238151057734
+  },
+  {
+    "object_id": "dumbbell",
+    "trial": 3,
+    "mass_factor": 1.0790647695650326,
+    "mu_factor": 1.1782071194539396
+  },
+  {
+    "object_id": "dumbbell",
+    "trial": 4,
+    "mass_factor": 0.9057825099135741,
+    "mu_factor": 1.1644906787518465
+  },
+  {
+    "object_id": "dumbbell",
+    "trial": 5,
+    "mass_factor": 1.076087615734821,
+    "mu_factor": 0.829162596283733
+  },
+  {
+    "object_id": "dumbbell",
+    "trial": 6,
+    "mass_factor": 1.0352099465177342,
+    "mu_factor": 1.1210754193601975
+  },
+  {
+    "object_id": "dumbbell",
+    "trial": 7,
+    "mass_factor": 1.091041443381672,
+    "mu_factor": 1.1827680584728186
+  },
+  {
+    "object_id": "dumbbell",
+    "trial": 8,
+    "mass_factor": 1.0845798076055821,
+    "mu_factor": 0.933270669313522
+  },
+  {
+    "object_id": "dumbbell",
+    "trial": 9,
+    "mass_factor": 0.9209691761989034,
+    "mu_factor": 1.1085484778187658
+  },
+  {
+    "object_id": "brick_real",
+    "trial": 0,
+    "mass_factor": 1.087368156204209,
+    "mu_factor": 1.145426215372905
+  },
+  {
+    "object_id": "brick_real",
+    "trial": 1,
+    "mass_factor": 0.9783764686667403,
+    "mu_factor": 1.1879371219322932
+  },
+  {
+    "object_id": "brick_real",
+    "trial": 2,
+    "mass_factor": 0.9430942746738727,
+    "mu_factor": 1.096931175221635
+  },
+  {
+    "object_id": "brick_real",
+    "trial": 3,
+    "mass_factor": 0.9622115495896367,
+    "mu_factor": 1.024742775272822
+  },
+  {
+    "object_id": "brick_real",
+    "trial": 4,
+    "mass_factor": 0.904083527948831,
+    "mu_factor": 1.1674674158372926
+  },
+  {
+    "object_id": "brick_real",
+    "trial": 5,
+    "mass_factor": 0.9170670559442843,
+    "mu_factor": 0.8815615481307406
+  },
+  {
+    "object_id": "brick_real",
+    "trial": 6,
+    "mass_factor": 1.096452210051794,
+    "mu_factor": 1.0335296134075203
+  },
+  {
+    "object_id": "brick_real",
+    "trial": 7,
+    "mass_factor": 0.997304955836935,
+    "mu_factor": 0.953557696440407
+  },
+  {
+    "object_id": "brick_real",
+    "trial": 8,
+    "mass_factor": 0.9044972176392986,
+    "mu_factor": 0.8771050640778116
+  },
+  {
+    "object_id": "brick_real",
+    "trial": 9,
+    "mass_factor": 1.0465398974554612,
+    "mu_factor": 0.8152362702162338
+  },
+  {
+    "object_id": "brick_foam",
+    "trial": 0,
+    "mass_factor": 0.9201862972614008,
+    "mu_factor": 1.0357183138957953
+  },
+  {
+    "object_id": "brick_foam",
+    "trial": 1,
+    "mass_factor": 0.9349125111661699,
+    "mu_factor": 1.004694972993052
+  },
+  {
+    "object_id": "brick_foam",
+    "trial": 2,
+    "mass_factor": 0.9357655010571074,
+    "mu_factor": 0.8659041690455832
+  },
+  {
+    "object_id": "brick_foam",
+    "trial": 3,
+    "mass_factor": 0.9914356487935023,
+    "mu_factor": 1.0412248535110635
+  },
+  {
+    "object_id": "brick_foam",
+    "trial": 4,
+    "mass_factor": 1.0334999833034575,
+    "mu_factor": 1.1645134265353252
+  },
+  {
+    "object_id": "brick_foam",
+    "trial": 5,
+    "mass_factor": 0.958008968750449,
+    "mu_factor": 0.9816719044198073
+  },
+  {
+    "object_id": "brick_foam",
+    "trial": 6,
+    "mass_factor": 0.9027503863549746,
+    "mu_factor": 1.099380840620543
+  },
+  {
+    "object_id": "brick_foam",
+    "trial": 7,
+    "mass_factor": 0.9756957645484088,
+    "mu_factor": 1.0331885805527654
+  },
+  {
+    "object_id": "brick_foam",
+    "trial": 8,
+    "mass_factor": 1.0845030560886773,
+    "mu_factor": 0.8627014804575165
+  },
+  {
+    "object_id": "brick_foam",
+    "trial": 9,
+    "mass_factor": 1.0911543942102628,
+    "mu_factor": 0.8638322514059774
+  },
+  {
+    "object_id": "opaque_empty",
+    "trial": 0,
+    "mass_factor": 1.0248523311040567,
+    "mu_factor": 0.9400301954852536
+  },
+  {
+    "object_id": "opaque_empty",
+    "trial": 1,
+    "mass_factor": 0.9770966461827338,
+    "mu_factor": 1.1999206007753427
+  },
+  {
+    "object_id": "opaque_empty",
+    "trial": 2,
+    "mass_factor": 0.9666566195410021,
+    "mu_factor": 1.1166470624962208
+  },
+  {
+    "object_id": "opaque_empty",
+    "trial": 3,
+    "mass_factor": 1.0539460202193087,
+    "mu_factor": 1.0686906877455176
+  },
+  {
+    "object_id": "opaque_empty",
+    "trial": 4,
+    "mass_factor": 1.0101432194841051,
+    "mu_factor": 0.9815546148298577
+  },
+  {
+    "object_id": "opaque_empty",
+    "trial": 5,
+    "mass_factor": 1.047251202339453,
+    "mu_factor": 1.1792477356192195
+  },
+  {
+    "object_id": "opaque_empty",
+    "trial": 6,
+    "mass_factor": 1.0811156673975661,
+    "mu_factor": 1.0948734236360969
+  },
+  {
+    "object_id": "opaque_empty",
+    "trial": 7,
+    "mass_factor": 0.9695905722532573,
+    "mu_factor": 1.1512775918072111
+  },
+  {
+    "object_id": "opaque_empty",
+    "trial": 8,
+    "mass_factor": 1.012376746898457,
+    "mu_factor": 1.0477053324390375
+  },
+  {
+    "object_id": "opaque_empty",
+    "trial": 9,
+    "mass_factor": 1.0758617612401717,
+    "mu_factor": 0.8431140181814015
+  },
+  {
+    "object_id": "opaque_full",
+    "trial": 0,
+    "mass_factor": 1.0783450739617721,
+    "mu_factor": 0.8894671695007306
+  },
+  {
+    "object_id": "opaque_full",
+    "trial": 1,
+    "mass_factor": 1.009666472897993,
+    "mu_factor": 1.015392733812451
+  },
+  {
+    "object_id": "opaque_full",
+    "trial": 2,
+    "mass_factor": 1.0345139819570175,
+    "mu_factor": 1.0738958933817537
+  },
+  {
+    "object_id": "opaque_full",
+    "trial": 3,
+    "mass_factor": 1.0579744658230608,
+    "mu_factor": 1.0213769163868551
+  },
+  {
+    "object_id": "opaque_full",
+    "trial": 4,
+    "mass_factor": 0.9231956601662763,
+    "mu_factor": 0.9269752795682356
+  },
+  {
+    "object_id": "opaque_full",
+    "trial": 5,
+    "mass_factor": 0.9446704619896886,
+    "mu_factor": 0.8867146142526521
+  },
+  {
+    "object_id": "opaque_full",
+    "trial": 6,
+    "mass_factor": 1.043332935868621,
+    "mu_factor": 1.0413618962829525
+  },
+  {
+    "object_id": "opaque_full",
+    "trial": 7,
+    "mass_factor": 0.9123267134101727,
+    "mu_factor": 0.9983161161112787
+  },
+  {
+    "object_id": "opaque_full",
+    "trial": 8,
+    "mass_factor": 0.9624699698786311,
+    "mu_factor": 1.0095359758119047
+  },
+  {
+    "object_id": "opaque_full",
+    "trial": 9,
+    "mass_factor": 1.0633409217589906,
+    "mu_factor": 0.9334626411183993
+  },
+  {
+    "object_id": "ball_hollow",
+    "trial": 0,
+    "mass_factor": 0.9045594426191401,
+    "mu_factor": 1.1223822426485033
+  },
+  {
+    "object_id": "ball_hollow",
+    "trial": 1,
+    "mass_factor": 0.9952422780137649,
+    "mu_factor": 1.1145201997285288
+  },
+  {
+    "object_id": "ball_hollow",
+    "trial": 2,
+    "mass_factor": 0.9332722502354965,
+    "mu_factor": 0.877087325066601
+  },
+  {
+    "object_id": "ball_hollow",
+    "trial": 3,
+    "mass_factor": 1.0249885208922211,
+    "mu_factor": 0.9306285083258677
+  },
+  {
+    "object_id": "ball_hollow",
+    "trial": 4,
+    "mass_factor": 0.9266202197228193,
+    "mu_factor": 1.073761658787658
+  },
+  {
+    "object_id": "ball_hollow",
+    "trial": 5,
+    "mass_factor": 1.0839229074120178,
+    "mu_factor": 1.1944126474437167
+  },
+  {
+    "object_id": "ball_hollow",
+    "trial": 6,
+    "mass_factor": 0.9604527882419372,
+    "mu_factor": 1.0988382843574678
+  },
+  {
+    "object_id": "ball_hollow",
+    "trial": 7,
+    "mass_factor": 0.9092408903988533,
+    "mu_factor": 0.8180636081289085
+  },
+  {
+    "object_id": "ball_hollow",
+    "trial": 8,
+    "mass_factor": 0.9794185473449494,
+    "mu_factor": 1.1828379785901226
+  },
+  {
+    "object_id": "ball_hollow",
+    "trial": 9,
+    "mass_factor": 1.0269459468809645,
+    "mu_factor": 0.9977280410931728
+  },
+  {
+    "object_id": "ball_solid",
+    "trial": 0,
+    "mass_factor": 0.9586608323287569,
+    "mu_factor": 1.1089643507166427
+  },
+  {
+    "object_id": "ball_solid",
+    "trial": 1,
+    "mass_factor": 0.9403624748887074,
+    "mu_factor": 1.1840796265381126
+  },
+  {
+    "object_id": "ball_solid",
+    "trial": 2,
+    "mass_factor": 0.976474171556821,
+    "mu_factor": 0.8061170918777991
+  },
+  {
+    "object_id": "ball_solid",
+    "trial": 3,
+    "mass_factor": 1.031394973745737,
+    "mu_factor": 1.008851956750172
+  },
+  {
+    "object_id": "ball_solid",
+    "trial": 4,
+    "mass_factor": 0.9033501087569301,
+    "mu_factor": 0.8508823867546419
+  },
+  {
+    "object_id": "ball_solid",
+    "trial": 5,
+    "mass_factor": 1.033070158053008,
+    "mu_factor": 0.9296428769109973
+  },
+  {
+    "object_id": "ball_solid",
+    "trial": 6,
+    "mass_factor": 0.9890699479691465,
+    "mu_factor": 0.9469561992403648
+  },
+  {
+    "object_id": "ball_solid",
+    "trial": 7,
+    "mass_factor": 1.0017579729378268,
+    "mu_factor": 1.1954864749368312
+  },
+  {
+    "object_id": "ball_solid",
+    "trial": 8,
+    "mass_factor": 1.0003833230246828,
+    "mu_factor": 1.029815310541791
+  },
+  {
+    "object_id": "ball_solid",
+    "trial": 9,
+    "mass_factor": 1.02061357712585,
+    "mu_factor": 0.9004608193403465
+  },
+  {
+    "object_id": "pan_handle",
+    "trial": 0,
+    "mass_factor": 1.0262205774104955,
+    "mu_factor": 1.0214495731911213
+  },
+  {
+    "object_id": "pan_handle",
+    "trial": 1,
+    "mass_factor": 0.927026917748763,
+    "mu_factor": 0.843747087270508
+  },
+  {
+    "object_id": "pan_handle",
+    "trial": 2,
+    "mass_factor": 0.9245538207474714,
+    "mu_factor": 1.1082568386613962
+  },
+  {
+    "object_id": "pan_handle",
+    "trial": 3,
+    "mass_factor": 1.0415526817738354,
+    "mu_factor": 1.0775360518638408
+  },
+  {
+    "object_id": "pan_handle",
+    "trial": 4,
+    "mass_factor": 1.062936578568378,
+    "mu_factor": 1.10972547636349
+  },
+  {
+    "object_id": "pan_handle",
+    "trial": 5,
+    "mass_factor": 1.0538451107708486,
+    "mu_factor": 1.0996584963943177
+  },
+  {
+    "object_id": "pan_handle",
+    "trial": 6,
+    "mass_factor": 1.022733817684978,
+    "mu_factor": 0.8037137437784806
+  },
+  {
+    "object_id": "pan_handle",
+    "trial": 7,
+    "mass_factor": 0.9459470056838881,
+    "mu_factor": 1.017515554944818
+  },
+  {
+    "object_id": "pan_handle",
+    "trial": 8,
+    "mass_factor": 0.9909299264496872,
+    "mu_factor": 0.9687484515409931
+  },
+  {
+    "object_id": "pan_handle",
+    "trial": 9,
+    "mass_factor": 0.9055907821101764,
+    "mu_factor": 0.9450880656751747
+  },
+  {
+    "object_id": "soap",
+    "trial": 0,
+    "mass_factor": 0.9164546832091591,
+    "mu_factor": 1.0228243133686576
+  },
+  {
+    "object_id": "soap",
+    "trial": 1,
+    "mass_factor": 0.914723058839722,
+    "mu_factor": 0.9110665195671189
+  },
+  {
+    "object_id": "soap",
+    "trial": 2,
+    "mass_factor": 1.0837134755432718,
+    "mu_factor": 0.9687900693221474
+  },
+  {
+    "object_id": "soap",
+    "trial": 3,
+    "mass_factor": 1.0648872411979886,
+    "mu_factor": 1.1809466962550679
+  },
+  {
+    "object_id": "soap",
+    "trial": 4,
+    "mass_factor": 0.9482933064505897,
+    "mu_factor": 0.850404722974258
+  },
+  {
+    "object_id": "soap",
+    "trial": 5,
+    "mass_factor": 1.0377626117300858,
+    "mu_factor": 0.818897467805106
+  },
+  {
+    "object_id": "soap",
+    "trial": 6,
+    "mass_factor": 0.9656308440198981,
+    "mu_factor": 0.9628747937399568
+  },
+  {
+    "object_id": "soap",
+    "trial": 7,
+    "mass_factor": 1.0578032792054444,
+    "mu_factor": 1.035977704366093
+  },
+  {
+    "object_id": "soap",
+    "trial": 8,
+    "mass_factor": 0.9210813899635287,
+    "mu_factor": 0.9766272346450208
+  },
+  {
+    "object_id": "soap",
+    "trial": 9,
+    "mass_factor": 1.080242012342123,
+    "mu_factor": 1.0635307125865274
+  },
+  {
+    "object_id": "wet_glass",
+    "trial": 0,
+    "mass_factor": 1.0631819702544167,
+    "mu_factor": 1.0124662026264732
+  },
+  {
+    "object_id": "wet_glass",
+    "trial": 1,
+    "mass_factor": 1.0940207265173698,
+    "mu_factor": 1.0025474431326082
+  },
+  {
+    "object_id": "wet_glass",
+    "trial": 2,
+    "mass_factor": 0.9585042900896801,
+    "mu_factor": 0.8791171930502351
+  },
+  {
+    "object_id": "wet_glass",
+    "trial": 3,
+    "mass_factor": 0.9556912561554118,
+    "mu_factor": 1.0497874424790312
+  },
+  {
+    "object_id": "wet_glass",
+    "trial": 4,
+    "mass_factor": 0.9366328183209031,
+    "mu_factor": 0.9448912742082088
+  },
+  {
+    "object_id": "wet_glass",
+    "trial": 5,
+    "mass_factor": 1.0540921492834754,
+    "mu_factor": 0.9347507623943746
+  },
+  {
+    "object_id": "wet_glass",
+    "trial": 6,
+    "mass_factor": 1.0181561972267794,
+    "mu_factor": 0.9517049258961241
+  },
+  {
+    "object_id": "wet_glass",
+    "trial": 7,
+    "mass_factor": 0.9114410982223223,
+    "mu_factor": 1.0472404864564042
+  },
+  {
+    "object_id": "wet_glass",
+    "trial": 8,
+    "mass_factor": 0.939207335476608,
+    "mu_factor": 1.0221472073040223
+  },
+  {
+    "object_id": "wet_glass",
+    "trial": 9,
+    "mass_factor": 1.0669421005200999,
+    "mu_factor": 1.0363185115057274
+  },
+  {
+    "object_id": "ice_cube",
+    "trial": 0,
+    "mass_factor": 1.053708234980544,
+    "mu_factor": 1.064499032656258
+  },
+  {
+    "object_id": "ice_cube",
+    "trial": 1,
+    "mass_factor": 1.063510618551563,
+    "mu_factor": 1.023588280829153
+  },
+  {
+    "object_id": "ice_cube",
+    "trial": 2,
+    "mass_factor": 1.0141520437316895,
+    "mu_factor": 1.0620389093218032
+  },
+  {
+    "object_id": "ice_cube",
+    "trial": 3,
+    "mass_factor": 1.092813405327855,
+    "mu_factor": 0.8613929957097787
+  },
+  {
+    "object_id": "ice_cube",
+    "trial": 4,
+    "mass_factor": 1.0092019662560159,
+    "mu_factor": 1.0061450107234993
+  },
+  {
+    "object_id": "ice_cube",
+    "trial": 5,
+    "mass_factor": 0.9190419817540544,
+    "mu_factor": 1.0824913785223687
+  },
+  {
+    "object_id": "ice_cube",
+    "trial": 6,
+    "mass_factor": 0.940283697736324,
+    "mu_factor": 1.1039075304121977
+  },
+  {
+    "object_id": "ice_cube",
+    "trial": 7,
+    "mass_factor": 1.0097609652338682,
+    "mu_factor": 1.150609332020527
+  },
+  {
+    "object_id": "ice_cube",
+    "trial": 8,
+    "mass_factor": 1.034760078383533,
+    "mu_factor": 0.9735686824792108
+  },
+  {
+    "object_id": "ice_cube",
+    "trial": 9,
+    "mass_factor": 1.031944149776194,
+    "mu_factor": 0.8422908890761872
+  },
+  {
+    "object_id": "water_1l",
+    "trial": 0,
+    "mass_factor": 1.0053616393216966,
+    "mu_factor": 1.069554649190682
+  },
+  {
+    "object_id": "water_1l",
+    "trial": 1,
+    "mass_factor": 0.9902970574818417,
+    "mu_factor": 1.1273142577233906
+  },
+  {
+    "object_id": "water_1l",
+    "trial": 2,
+    "mass_factor": 1.031288335508534,
+    "mu_factor": 0.8838979764923777
+  },
+  {
+    "object_id": "water_1l",
+    "trial": 3,
+    "mass_factor": 0.9748764213983401,
+    "mu_factor": 1.0617927285132078
+  },
+  {
+    "object_id": "water_1l",
+    "trial": 4,
+    "mass_factor": 0.9791762549332866,
+    "mu_factor": 1.112395439855479
+  },
+  {
+    "object_id": "water_1l",
+    "trial": 5,
+    "mass_factor": 1.0580665770572661,
+    "mu_factor": 0.9770658163921068
+  },
+  {
+    "object_id": "water_1l",
+    "trial": 6,
+    "mass_factor": 1.0848344027438144,
+    "mu_factor": 0.9487436944465194
+  },
+  {
+    "object_id": "water_1l",
+    "trial": 7,
+    "mass_factor": 1.0694180330914798,
+    "mu_factor": 1.1756633278716035
+  },
+  {
+    "object_id": "water_1l",
+    "trial": 8,
+    "mass_factor": 1.0038324376735832,
+    "mu_factor": 0.9418211007197488
+  },
+  {
+    "object_id": "water_1l",
+    "trial": 9,
+    "mass_factor": 1.0668085167489934,
+    "mu_factor": 0.8957449576065394
+  }
+]

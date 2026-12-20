@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "repo": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "device": "cpu",
+  "dtype": "float32",
+  "parameter_count": 134515008,
+  "load_s": 0.6594444580041454
+}

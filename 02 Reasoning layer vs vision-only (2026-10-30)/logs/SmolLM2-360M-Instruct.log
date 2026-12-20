@@ -1,0 +1,46 @@
+Download HuggingFaceTB/SmolLM2-360M-Instruct/config.json (846 bytes)
+Download HuggingFaceTB/SmolLM2-360M-Instruct/generation_config.json (132 bytes)
+Download HuggingFaceTB/SmolLM2-360M-Instruct/merges.txt (466391 bytes)
+Download HuggingFaceTB/SmolLM2-360M-Instruct/model.safetensors (723674912 bytes)
+Download HuggingFaceTB/SmolLM2-360M-Instruct/special_tokens_map.json (655 bytes)
+Download HuggingFaceTB/SmolLM2-360M-Instruct/tokenizer.json (2104556 bytes)
+Download HuggingFaceTB/SmolLM2-360M-Instruct/tokenizer_config.json (3764 bytes)
+Download HuggingFaceTB/SmolLM2-360M-Instruct/vocab.json (800662 bytes)
+W1030 23:51:21.895064 26614 .venv/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<03:09,  1.52it/s]Loading weights:  54%|█████▍    | 157/290 [00:00<00:00, 279.96it/s]Loading weights:  86%|████████▌ | 249/290 [00:01<00:00, 226.63it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 200.74it/s]
+SmolLM2-360M-Instruct paper_airplane: JSON OK 4.36s
+SmolLM2-360M-Instruct paper_cup: JSON OK 4.42s
+SmolLM2-360M-Instruct dried_yuba: JSON OK 4.42s
+SmolLM2-360M-Instruct raspberry: JSON OK 4.37s
+SmolLM2-360M-Instruct hard_taco: JSON OK 4.44s
+SmolLM2-360M-Instruct mandarin: JSON OK 4.19s
+SmolLM2-360M-Instruct stuffed_toy: JSON OK 4.46s
+SmolLM2-360M-Instruct cup_water: JSON OK 4.58s
+SmolLM2-360M-Instruct bag_noodles: JSON OK 5.00s
+SmolLM2-360M-Instruct avocado: JSON OK 4.25s
+SmolLM2-360M-Instruct spray_bottle: JSON OK 4.19s
+SmolLM2-360M-Instruct bag_rice: JSON OK 4.18s
+SmolLM2-360M-Instruct sponge: JSON OK 4.22s
+SmolLM2-360M-Instruct egg_raw: JSON OK 4.58s
+SmolLM2-360M-Instruct egg_boiled: JSON OK 4.58s
+SmolLM2-360M-Instruct tofu: JSON OK 4.28s
+SmolLM2-360M-Instruct bread: JSON OK 4.37s
+SmolLM2-360M-Instruct chips_bag: JSON OK 4.37s
+SmolLM2-360M-Instruct banana: JSON OK 8.11s
+SmolLM2-360M-Instruct tomato: JSON OK 15.53s
+SmolLM2-360M-Instruct stress_ball: JSON OK 9.16s
+SmolLM2-360M-Instruct pen: JSON OK 22.10s
+SmolLM2-360M-Instruct knife: JSON OK 10.82s
+SmolLM2-360M-Instruct bottle_empty: JSON OK 6.04s
+SmolLM2-360M-Instruct dumbbell: FALLBACK 17.59s
+SmolLM2-360M-Instruct brick_real: JSON OK 5.57s
+SmolLM2-360M-Instruct brick_foam: JSON OK 5.57s
+SmolLM2-360M-Instruct opaque_empty: JSON OK 5.11s
+SmolLM2-360M-Instruct opaque_full: JSON OK 5.11s
+SmolLM2-360M-Instruct ball_hollow: JSON OK 5.05s
+SmolLM2-360M-Instruct ball_solid: JSON OK 5.05s
+SmolLM2-360M-Instruct pan_handle: JSON OK 5.00s
+SmolLM2-360M-Instruct soap: JSON OK 5.25s
+SmolLM2-360M-Instruct wet_glass: JSON OK 5.00s
+SmolLM2-360M-Instruct ice_cube: JSON OK 4.58s
+SmolLM2-360M-Instruct water_1l: JSON OK 4.98s

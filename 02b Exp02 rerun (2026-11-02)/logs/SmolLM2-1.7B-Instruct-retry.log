@@ -1,0 +1,38 @@
+W1031 00:17:42.404473 36340 .venv/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/218 [00:00<?, ?it/s]Loading weights:   0%|          | 1/218 [00:00<03:27,  1.05it/s]Loading weights:  18%|█▊        | 40/218 [00:01<00:03, 51.06it/s]Loading weights:  28%|██▊       | 62/218 [00:01<00:03, 45.14it/s]Loading weights:  35%|███▍      | 76/218 [00:02<00:04, 34.39it/s]Loading weights:  39%|███▉      | 85/218 [00:02<00:04, 33.09it/s]Loading weights:  43%|████▎     | 93/218 [00:02<00:03, 32.64it/s]Loading weights:  47%|████▋     | 102/218 [00:03<00:03, 32.63it/s]Loading weights:  51%|█████     | 111/218 [00:03<00:03, 31.72it/s]Loading weights:  55%|█████▌    | 120/218 [00:03<00:03, 31.91it/s]Loading weights:  59%|█████▉    | 129/218 [00:04<00:02, 31.16it/s]Loading weights:  63%|██████▎   | 138/218 [00:04<00:02, 31.04it/s]Loading weights:  67%|██████▋   | 147/218 [00:04<00:02, 30.81it/s]Loading weights:  72%|███████▏  | 156/218 [00:04<00:02, 28.92it/s]Loading weights:  76%|███████▌  | 165/218 [00:05<00:01, 30.94it/s]Loading weights:  80%|███████▉  | 174/218 [00:05<00:01, 30.16it/s]Loading weights:  84%|████████▍ | 183/218 [00:05<00:01, 29.76it/s]Loading weights:  88%|████████▊ | 192/218 [00:06<00:00, 28.42it/s]Loading weights:  92%|█████████▏| 201/218 [00:06<00:00, 28.31it/s]Loading weights:  96%|█████████▋| 210/218 [00:06<00:00, 28.47it/s]Loading weights: 100%|██████████| 218/218 [00:06<00:00, 31.91it/s]
+SmolLM2-1.7B-Instruct paper_airplane: JSON OK 22.96s
+SmolLM2-1.7B-Instruct paper_cup: JSON OK 21.05s
+SmolLM2-1.7B-Instruct dried_yuba: JSON OK 175.51s
+SmolLM2-1.7B-Instruct raspberry: JSON OK 20.85s
+SmolLM2-1.7B-Instruct hard_taco: JSON OK 91.52s
+SmolLM2-1.7B-Instruct mandarin: JSON OK 65.25s
+SmolLM2-1.7B-Instruct stuffed_toy: JSON OK 22.79s
+SmolLM2-1.7B-Instruct cup_water: JSON OK 21.88s
+SmolLM2-1.7B-Instruct bag_noodles: JSON OK 22.92s
+SmolLM2-1.7B-Instruct avocado: JSON OK 20.60s
+SmolLM2-1.7B-Instruct spray_bottle: JSON OK 23.45s
+SmolLM2-1.7B-Instruct bag_rice: JSON OK 22.11s
+SmolLM2-1.7B-Instruct sponge: JSON OK 20.81s
+SmolLM2-1.7B-Instruct egg_raw: FALLBACK 37.00s
+SmolLM2-1.7B-Instruct egg_boiled: FALLBACK 37.00s
+SmolLM2-1.7B-Instruct tofu: JSON OK 27.63s
+SmolLM2-1.7B-Instruct bread: JSON OK 51.21s
+SmolLM2-1.7B-Instruct chips_bag: JSON OK 30.42s
+SmolLM2-1.7B-Instruct banana: JSON OK 26.04s
+SmolLM2-1.7B-Instruct tomato: JSON OK 24.27s
+SmolLM2-1.7B-Instruct stress_ball: JSON OK 38.96s
+SmolLM2-1.7B-Instruct pen: JSON OK 22.24s
+SmolLM2-1.7B-Instruct knife: JSON OK 26.65s
+SmolLM2-1.7B-Instruct bottle_empty: JSON OK 26.84s
+SmolLM2-1.7B-Instruct dumbbell: JSON OK 126.60s
+SmolLM2-1.7B-Instruct brick_real: JSON OK 24.61s
+SmolLM2-1.7B-Instruct brick_foam: JSON OK 24.61s
+SmolLM2-1.7B-Instruct opaque_empty: JSON OK 21.56s
+SmolLM2-1.7B-Instruct opaque_full: JSON OK 21.56s
+SmolLM2-1.7B-Instruct ball_hollow: JSON OK 151.22s
+SmolLM2-1.7B-Instruct ball_solid: JSON OK 151.22s
+SmolLM2-1.7B-Instruct pan_handle: JSON OK 73.98s
+SmolLM2-1.7B-Instruct soap: JSON OK 39.80s
+SmolLM2-1.7B-Instruct wet_glass: JSON OK 35.59s
+SmolLM2-1.7B-Instruct ice_cube: JSON OK 34.14s
+SmolLM2-1.7B-Instruct water_1l: JSON OK 24.18s

@@ -1,0 +1,54 @@
+Cached complete: AhiskaAI-10M-Instruct
+Cached complete: Stentor-30M-Instruct
+Cached complete: TinyStories-26M-Instruct
+Cached complete: SmolLM2-135M-Instruct
+Cached complete: SmolLM2-360M-Instruct
+Cached complete: Qwen2.5-0.5B-Instruct
+Cached complete: Qwen2.5-1.5B-Instruct
+Cached complete: SmolLM2-1.7B-Instruct
+Start Qwen2.5-3B-Instruct-4bit log: Qwen2.5-3B-Instruct-4bit.log
+{
+  "status": "skipped",
+  "repo": "mlx-community/Qwen2.5-3B-Instruct-4bit",
+  "revision": "4f83f8f146fdf28b512a06562b671d7af4fab457",
+  "reason": "ImportError: [metal::load_device] No Metal device available. This typically occurs in headless, sandboxed, or virtualized macOS sessions where the GPU is not accessible."
+}
+Cached complete: material-MiniLM-22M
+Cached complete: GPT-6.1-Sol-multipliers
+Sim complete paper_airplane 130 trials
+Sim complete paper_cup 260 trials
+Sim complete dried_yuba 390 trials
+Sim complete raspberry 520 trials
+Sim complete hard_taco 650 trials
+Sim complete mandarin 780 trials
+Sim complete stuffed_toy 910 trials
+Sim complete cup_water 1040 trials
+Sim complete bag_noodles 1170 trials
+Sim complete avocado 1300 trials
+Sim complete spray_bottle 1430 trials
+Sim complete bag_rice 1560 trials
+Sim complete sponge 1690 trials
+Sim complete egg_raw 1820 trials
+Sim complete egg_boiled 1950 trials
+Sim complete tofu 2080 trials
+Sim complete bread 2210 trials
+Sim complete chips_bag 2340 trials
+Sim complete banana 2470 trials
+Sim complete tomato 2600 trials
+Sim complete stress_ball 2730 trials
+Sim complete pen 2860 trials
+Sim complete knife 2990 trials
+Sim complete bottle_empty 3120 trials
+Sim complete dumbbell 3250 trials
+Sim complete brick_real 3380 trials
+Sim complete brick_foam 3510 trials
+Sim complete opaque_empty 3640 trials
+Sim complete opaque_full 3770 trials
+Sim complete ball_hollow 3900 trials
+Sim complete ball_solid 4030 trials
+Sim complete pan_handle 4160 trials
+Sim complete soap 4290 trials
+Sim complete wet_glass 4420 trials
+Sim complete ice_cube 4550 trials
+Sim complete water_1l 4680 trials
+Wrote summary.md and audit CSVs.
